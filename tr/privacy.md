@@ -17,6 +17,7 @@ Bu metin, Gori iOS uygulamasının ("Gori", "uygulama") hangi kişisel verileri 
 > - Yapay zekâ özellikleri, cevap üretmek için gereken verileri OpenAI'a gönderir. Adınız, e-postanız veya iletişim bilgileriniz gönderilmez, çünkü bunlar bizde yoktur.
 > - Reklam yok, uygulamalar veya web siteleri arası takip yok, verileriniz asla satılmaz.
 > - Kullanım analitiği ve çökme raporları yalnızca izin verirseniz çalışır.
+> - İlk ekranda rızanızı verene kadar uygulama, sürümünüzün hâlâ desteklenip desteklenmediğine dair anonim bir kontrol dışında bize veya herhangi bir hizmet sağlayıcıya kişisel veri göndermez ve sağlık verisi saklamaz.
 > - Hesabınızı ve tüm verilerinizi istediğiniz an uygulamadan silebilirsiniz: Profil › Hesabı sil.
 
 ## 1. Veri sorumlusu
@@ -29,7 +30,7 @@ Gizlilikle ilgili tüm konular için iletişim: **[ahmetozgultr@gmail.com](mailt
 
 ## 2. Hesabınız nasıl çalışır
 
-Gori'yi ilk açtığınızda uygulama sunucumuzda **anonim bir hesap** oluşturur. Bu hesap, uygulamanın ürettiği ve cihazınızın Anahtar Zinciri'nde (Keychain) saklanan rastgele bir cihaz tanımlayıcısına bağlıdır. Kullanıcı adı, şifre veya e-posta gerekmez.
+İlk ekranda rızanızı verdikten sonra uygulama sunucumuzda **anonim bir hesap** oluşturur. Bu hesap, uygulamanın ürettiği ve cihazınızın Anahtar Zinciri'nde (Keychain) saklanan rastgele bir cihaz tanımlayıcısına bağlıdır. Kullanıcı adı, şifre veya e-posta gerekmez.
 
 Uygulamayı aynı cihazda silip yeniden yüklerseniz, uygulama bu tanımlayıcı sayesinde sizi mevcut hesabınıza yeniden bağlar ve verileriniz geri gelir. E-posta ile giriş olmadığı için **yeni bir cihaza geçtiğinizde verileriniz taşınmaz.**
 
@@ -38,6 +39,8 @@ Uygulamayı aynı cihazda silip yeniden yüklerseniz, uygulama bu tanımlayıcı
 | Kategori | Örnekler | Kaynak |
 |---|---|---|
 | Hesap ve cihaz tanımlayıcıları | anonim kullanıcı kimliği, uygulamanın ürettiği cihaz tanımlayıcısı, bildirim abonelik kimliği | uygulama ve hizmet sağlayıcılarımız tarafından üretilir |
+| Bağlantı ve cihaz bilgileri | IP adresi, cihaz modeli, işletim sistemi sürümü, uygulama sürümü | uygulama sunucumuza (Supabase), OneSignal'a, RevenueCat'e ve yalnızca rızayla Firebase'e bağlandığında cihazınız tarafından otomatik gönderilir |
+| Rıza kayıtları | hangi rızaları ne zaman verdiğiniz veya değiştirdiğiniz, dil, gösterilen rıza metinlerinin sürümü ve parmak izi (hash), uygulama sürümü | rıza verdiğinizde veya değiştirdiğinizde uygulama |
 | Profil | cinsiyet, doğum tarihi (yaşınız kullanılır), antrenman hedefi, deneyim seviyesi, birim tercihi, dil, tema | siz |
 | **Sağlık ve fitness verileri** (özel nitelikli kişisel veri) | vücut ağırlığı, vücut ölçüleri (örneğin bel, yağ oranı, yağsız kütle), antrenmanlar, egzersizler, setler, tekrarlar, ağırlıklar, dinlenme ve süre, antrenman programları, notlar, günlük adım sayıları, yapay zekâya belirttiğiniz sakatlıklar veya kısıtlamalar | siz. Adım sayıları iPhone'unuzun hareket sensöründen alınır. |
 | Yapay zekâ koçu içeriği | koça gönderdiğiniz mesajlar, eklediğiniz özetler (antrenman özeti, vücut ölçüleri, program, güç gelişimi, haftalık özet) ve cevaplar | siz ve yapay zekâ |
@@ -61,11 +64,14 @@ Uygulamayı aynı cihazda silip yeniden yüklerseniz, uygulama bu tanımlayıcı
 | Abonelik: premium durumunun kontrolü ve geri yüklenmesi | satın alma verileri, hesap kimliği | sözleşme (md. 5/2-c), hukuki yükümlülük (md. 5/2-ç) | sözleşme (md. 6/1-b), hukuki yükümlülük (md. 6/1-c) |
 | Kötüye kullanımın önlenmesi: yapay zekâya gönderilen serbest metnin denetlenmesi, kullanım limitleri, ücretsiz denemenin tekrar tekrar kullanılmasının önlenmesi | yapay zekâ girdileri, hesap kimliği, cihaz tanımlayıcısının tek yönlü özeti (hash), kullanılan ücretsiz mesaj sayısı | temel hak ve özgürlüklerinize zarar vermemek kaydıyla veri sorumlusunun meşru menfaati (md. 5/2-f) | meşru menfaat (md. 6/1-f) |
 | Hataları düzeltmek ve uygulamayı geliştirmek için çökme raporları ve kullanım analitiği | tanılama, kullanım analitiği | **açık rıza** (md. 5/1) | **rıza** (md. 6/1-a) |
+| Rızanızı verdiğinizi, ne zaman ve hangi metne verdiğinizi ispatlamak | rıza kayıtları | bir hakkın tesisi, kullanılması veya korunması (md. 5/2-e) | rızayı ispat etme hukuki yükümlülüğü (md. 6/1-c ile md. 7/1) |
 | Başvurularınızı yanıtlamak ve mevzuata uymak | mesajınız, hesap kimliği | hukuki yükümlülük (md. 5/2-ç), bir hakkın tesisi, kullanılması veya korunması (md. 5/2-e) | hukuki yükümlülük (md. 6/1-c), meşru menfaat (md. 6/1-f) |
 
 **Kişisel veri toplama yöntemi.** Veriler, uygulamaya girdiğiniz bilgiler, cihaz sensörleri ve uygulamanın çalışması sırasında elektronik ortamda otomatik yollarla toplanır.
 
-**Açık rızanız.** Uygulama, herhangi bir sağlık verisi kaydetmeden önce sağlık verilerinizin işlenmesi ve yurt dışına aktarılması (bölüm 7) için açık rızanızı ister. Analitik ve çökme raporlarına izin verip vermediğinizi ise ayrıca sorar. Analitik iznini istediğiniz zaman Ayarlar › Gizlilik'ten geri alabilirsiniz. Sağlık verileri Gori'nin temel işlevi olduğundan bu rızayı hesabınızı silerek (Profil › Hesabı sil) geri alırsınız. Rızanın geri alınması, o tarihe kadar yapılan işlemlerin hukuka uygunluğunu etkilemez.
+**Açık rızanız.** Uygulama, herhangi bir sağlık verisi kaydetmeden önce sağlık verilerinizin işlenmesi ve yurt dışına aktarılması (bölüm 7) için açık rızanızı ister. Analitik ve çökme raporlarına izin verip vermediğinizi ise ayrıca sorar. Analitik iznini istediğiniz zaman Ayarlar › Gizlilik'ten geri alabilirsiniz. Sağlık verileri Gori'nin temel işlevi olduğundan bu rızayı hesabınızı silerek (Profil › Hesabı sil) geri alırsınız. Rızanın geri alınması, o tarihe kadar yapılan işlemlerin hukuka uygunluğunu etkilemez. Rızanızı her verdiğinizde veya değiştirdiğinizde uygulama, rızanızı ispat edebilmemiz için sunucumuzda bir rıza kaydı saklar (neyi seçtiğiniz, ne zaman, hangi dilde ve gösterilen metinlerin parmak izi). Bu kayıt IP adresi veya cihaz tanımlayıcısı içermez ve sonradan değiştirilemez.
+
+**Rızanızdan önce hiçbir şey.** İlk ekranda rızanızı verene kadar uygulama bize veya herhangi bir hizmet sağlayıcıya kişisel veri göndermez ve sağlık verisi saklamaz. Hesabınızı oluşturmaz, OneSignal, RevenueCat veya Firebase'e bağlanmaz, ilk ekranlardaki cevaplarınızı yalnızca bellekte tutar. Tek istisna, uygulama sürümünüzün hâlâ desteklenip desteklenmediğine dair anonim bir kontroldür (uygulama çevrimdışı olduğunu düşündüğü sürece de anonim bir bağlantı testi). Her internet isteğinde olduğu gibi bunlar IP adresinizi sunucumuza gösterir, ancak hesap veya cihaz tanımlayıcısı taşımaz.
 
 **Rıza verilmezse.** Gori sağlık ve fitness verileri olmadan çalışamaz, bu yüzden bu rıza olmadan uygulama kullanılamaz. Analitiği reddetmenin uygulamanın işlevlerine hiçbir etkisi yoktur.
 
@@ -87,7 +93,7 @@ Yapay zekâ cevapları hatalı olabilir ve **tıbbi tavsiye değildir** (bkz. [K
 
 ## 6. Kişisel verilerin aktarıldığı taraflar
 
-Kişisel verilerinizi satmayız, kiralamayız ve reklam amacıyla paylaşmayız. Aşağıdaki hizmet sağlayıcılarla (veri işleyenler) çalışırız. Bu sağlayıcılar verileri yalnızca talimatlarımız doğrultusunda ve veri işleme sözleşmeleri çerçevesinde işler:
+Kişisel verilerinizi satmayız, kiralamayız ve reklam amacıyla paylaşmayız. Aşağıdaki hizmet sağlayıcılarla (veri işleyenler) çalışırız. Bu sağlayıcılar verileri bize hizmetlerini sunmak için, kendi kullanım koşulları ve veri koruma koşulları çerçevesinde işler. Kendileriyle ayrıca imzalanmış bir veri işleme sözleşmemiz yoktur:
 
 | Sağlayıcı | Amaç | Konum |
 |---|---|---|
@@ -104,17 +110,18 @@ Apple, satın alma ve ödeme verilerini kendi gizlilik politikası kapsamında b
 
 Yukarıdaki sağlayıcıların bir kısmı Türkiye ve Avrupa Ekonomik Alanı (AEA) dışında, ağırlıklı olarak ABD'de bulunur veya verileri orada işler.
 
-- **Türkiye'deki kullanıcılar için:** kişisel veriler KVKK md. 9 kapsamında yurt dışına aktarılır. Aktarım, sağlayıcıların veri işleme koşullarındaki veri koruma taahhütlerine ve herhangi bir sağlık verisi kaydedilmeden önce uygulamada verdiğiniz **açık rızaya** dayanır.
-- **AEA, Birleşik Krallık ve İsviçre'deki kullanıcılar için:** aktarımlar, sağlayıcı sertifikalıysa Avrupa Komisyonu'nun AB-ABD Veri Gizliliği Çerçevesi (Data Privacy Framework) yeterlilik kararına, değilse sağlayıcının veri işleme koşullarındaki Standart Sözleşme Maddelerine (GDPR md. 46) dayanır.
-- **Brezilya'daki kullanıcılar için:** aktarımlar, standart sözleşme maddeleri ve rızanız dahil LGPD md. 33'ün izin verdiği mekanizmalara dayanır.
+- **Türkiye'deki kullanıcılar için:** kişisel veriler KVKK md. 9 kapsamında, herhangi bir veri cihazınızdan çıkmadan önce rıza ekranında ayrı bir kutuyla verdiğiniz **açık rızaya** dayanılarak yurt dışına aktarılır. Bu sağlayıcılarla KVKK kapsamında **standart sözleşme imzalanmamıştır** ve md. 9'daki diğer güvencelerden hiçbiri mevcut değildir. Sağlayıcılar yalnızca kendi kullanım koşullarıyla bağlıdır. Bu rızayı hesabınızı silerek (Profil › Hesabı sil) geri alabilirsiniz. Uygulama bu sağlayıcılar olmadan çalışamaz.
+- **AEA, Birleşik Krallık ve İsviçre'deki kullanıcılar için:** aktarımlar, sağlayıcı sertifikalıysa Avrupa Komisyonu'nun AB-ABD Veri Gizliliği Çerçevesi (Data Privacy Framework) yeterlilik kararına, değilse sağlayıcının koşulları içeriyorsa Standart Sözleşme Maddelerine (GDPR md. 46) dayanır.
+- **Brezilya'daki kullanıcılar için:** aktarımlar LGPD md. 33'ün izin verdiği mekanizmalara, özellikle özel rızanıza ve sağlayıcının koşulları içeriyorsa standart sözleşme maddelerine dayanır.
 
 ## 8. Saklama süreleri
 
-- **Hesap, profil, sağlık ve fitness verileri:** hesabınız var olduğu sürece. Uygulamadan hesabınızı sildiğinizde veritabanımızdan hemen silinir.
+- **Hesap, profil, sağlık ve fitness verileri:** hesabınız var olduğu sürece. Uygulamadan hesabınızı sildiğinizde veritabanımızdan hemen silinir (aşağıdaki rıza kayıtları hariç).
+- **Rıza kayıtları:** hesabınız var olduğu sürece. Hesabınızı sildiğinizde rızanızın geri alındığını gösteren bir kayıt ekler, ardından kayıtları hesabınızdan ayırırız: yanlarında yalnızca hesap kimliğinizin tek yönlü özeti (hash) kalır, böylece bize hesap kimliğinizi gönderirseniz yine bulunabilirler. Bir uyuşmazlıkta rızanızı ispat edebilmek için (KVKK md. 5/2-e) silme tarihinden itibaren **3 yıl** saklanır, ardından otomatik silinir. Sağlık verisi içermez.
 - **Teknik silme kayıtları** (eşitlemenin tutarlı kalması için hangi kayıtların silindiğini gösteren kayıtlar): 30 gün sonra silinir.
 - **Altyapı sağlayıcımızın tuttuğu yedekler:** sağlayıcının yedekleme döngüsü içinde, en geç 30 gün içinde üzerine yazılır.
 - **Haftalık özetler:** 12 hafta sonra otomatik silinir.
-- **Ücretsiz deneme sayacı:** hesap silindikten sonra yeniden yüklemenin ücretsiz denemeyi sıfırlamaması için yalnızca cihaz tanımlayıcısının tek yönlü özetini (hash) ve kullanılmış ücretsiz yapay zekâ mesajı sayısını saklarız. Bu kayıt sağlık verisi içermez ve silinen verilerinize ulaşmak için kullanılamaz.
+- **Ücretsiz deneme sayacı:** hesap silindikten sonra yeniden yüklemenin ücretsiz denemeyi sıfırlamaması için cihaz tanımlayıcısının tek yönlü özetini (hash) ve kullanılmış ücretsiz yapay zekâ mesajı sayısını saklarız. Bu kayıt sağlık verisi içermez ve silinen verilerinize ulaşmak için kullanılamaz.
 - **RevenueCat'teki satın alma verileri:** hesabınızı sildiğinizde RevenueCat müşteri kaydınız silinir. Apple satın alma kayıtlarını kendi politikası ve yasal saklama kuralları çerçevesinde tutar.
 - **OneSignal'daki bildirim verileri:** hesabınızı sildiğinizde OneSignal kullanıcı kaydınız silinir.
 - **Çökme raporları:** 90 gün. **Kullanım analitiği:** en fazla 14 ay, ardından Google tarafından otomatik silinir.

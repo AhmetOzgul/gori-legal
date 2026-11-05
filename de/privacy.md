@@ -17,6 +17,7 @@ Diese Datenschutzerklärung erklärt, welche personenbezogenen Daten die iOS-App
 > - KI-Funktionen senden die jeweils nötigen Daten an OpenAI, um eine Antwort zu erzeugen. Name, E-Mail oder Kontaktdaten werden nie gesendet, denn wir haben sie nicht.
 > - Keine Werbung, kein Tracking über Apps oder Websites hinweg, und wir verkaufen deine Daten nie.
 > - Nutzungsanalyse und Absturzberichte laufen nur, wenn du sie erlaubst.
+> - Bis du auf dem ersten Bildschirm einwilligst, sendet die App weder an uns noch an einen Dienstleister personenbezogene Daten und speichert keine Gesundheitsdaten, abgesehen von einer anonymen Prüfung, ob deine App-Version noch unterstützt wird.
 > - Du kannst dein Konto und alle Daten jederzeit in der App löschen: Profil › Konto löschen.
 
 ## 1. Verantwortlicher
@@ -29,7 +30,7 @@ Kontakt für alle Datenschutzfragen: **[ahmetozgultr@gmail.com](mailto:ahmetozgu
 
 ## 2. So funktioniert dein Konto
 
-Beim ersten Öffnen legt Gori auf unserem Server ein **anonymes Konto** an. Es ist mit einer zufälligen Gerätekennung verknüpft, die die App erzeugt und im Schlüsselbund (Keychain) deines Geräts speichert. Benutzername, Passwort oder E-Mail-Adresse brauchst du nicht.
+Nachdem du auf dem ersten Bildschirm eingewilligt hast, legt Gori auf unserem Server ein **anonymes Konto** an. Es ist mit einer zufälligen Gerätekennung verknüpft, die die App erzeugt und im Schlüsselbund (Keychain) deines Geräts speichert. Benutzername, Passwort oder E-Mail-Adresse brauchst du nicht.
 
 Wenn du die App auf demselben Gerät löschst und neu installierst, verbindet dich die App über diese Kennung wieder mit deinem Konto, und deine Daten sind zurück. Da es keinen E-Mail-Login gibt, **werden deine Daten bei einem Gerätewechsel nicht übertragen.**
 
@@ -38,6 +39,8 @@ Wenn du die App auf demselben Gerät löschst und neu installierst, verbindet di
 | Kategorie | Beispiele | Quelle |
 |---|---|---|
 | Konto- und Gerätekennungen | anonyme Nutzer-ID, von der App erzeugte Gerätekennung, Benachrichtigungs-Abo-ID | von der App und unseren Dienstleistern erzeugt |
+| Verbindungs- und Gerätedaten | IP-Adresse, Gerätemodell, Betriebssystemversion, App-Version | sendet dein Gerät automatisch, wenn die App sich mit unserem Server (Supabase), OneSignal, RevenueCat und, nur mit Einwilligung, Firebase verbindet |
+| Einwilligungsnachweise | welche Einwilligungen du wann erteilt oder geändert hast, Sprache, Version und Fingerabdruck (Hash) der angezeigten Einwilligungstexte, App-Version | die App, wenn du eine Einwilligung erteilst oder änderst |
 | Profil | Geschlecht, Geburtsdatum (wir nutzen dein Alter), Trainingsziel, Erfahrungslevel, Einheiten, Sprache, Design | du |
 | **Gesundheits- und Fitnessdaten** | Körpergewicht, Körpermaße (z. B. Taille, Körperfettanteil, fettfreie Masse), Workouts, Übungen, Sätze, Wiederholungen, Gewichte, Pausen und Dauer, Trainingspläne, Notizen, tägliche Schritte, Verletzungen oder Einschränkungen, die du der KI nennst | du. Die Schritte stammen vom Bewegungssensor deines iPhones. |
 | Inhalte des KI-Coaches | Nachrichten an den KI-Coach, angehängte Zusammenfassungen (Trainingsübersicht, Körperwerte, Plan, Kraftentwicklung, Wochenrückblick) und die Antworten | du und die KI |
@@ -61,9 +64,12 @@ Wenn du die App auf demselben Gerät löschst und neu installierst, verbindet di
 | Abonnements: Prüfen und Wiederherstellen des Premium-Status | Kaufdaten, Konto-ID | Vertrag (Art. 6 Abs. 1 lit. b), rechtliche Pflicht (Art. 6 Abs. 1 lit. c) | Vertrag, rechtliche Pflicht (Art. 5 Abs. 2 lit. c, ç) |
 | Missbrauchsvermeidung: Moderation von Freitext an die KI, Nutzungslimits, Verhindern wiederholter Nutzung der Gratis-Testphase | KI-Eingaben, Konto-ID, Einweg-Hash der Gerätekennung, Zahl der genutzten Gratis-Nachrichten | berechtigtes Interesse an einem sicheren, fairen Dienst (Art. 6 Abs. 1 lit. f) | berechtigtes Interesse (Art. 5 Abs. 2 lit. f) |
 | Absturzberichte und Nutzungsanalyse zur Fehlerbehebung und Verbesserung | Diagnose, Nutzungsanalyse | **Einwilligung** (Art. 6 Abs. 1 lit. a; § 25 Abs. 1 TDDDG) | ausdrückliche Einwilligung (Art. 5 Abs. 1) |
+| Nachweis, dass, wann und zu welchem Wortlaut du eingewilligt hast | Einwilligungsnachweise | rechtliche Pflicht, die Einwilligung nachweisen zu können (Art. 6 Abs. 1 lit. c i. V. m. Art. 7 Abs. 1) | Begründung, Ausübung oder Schutz eines Rechts (Art. 5 Abs. 2 lit. e) |
 | Beantwortung deiner Anfragen, Einhaltung von Gesetzen | deine Nachricht, Konto-ID | rechtliche Pflicht (Art. 6 Abs. 1 lit. c), berechtigtes Interesse (Art. 6 Abs. 1 lit. f) | rechtliche Pflicht, Rechtsverteidigung (Art. 5 Abs. 2 lit. ç, e) |
 
-**Deine Einwilligung.** Bevor die App Gesundheitsdaten speichert, bittet sie um deine ausdrückliche Einwilligung in deren Verarbeitung und Übermittlung ins Ausland (Abschnitt 7). Separat fragt sie, ob du Analyse und Absturzberichte erlaubst. Die Analyse-Einwilligung kannst du jederzeit unter Einstellungen › Datenschutz widerrufen. Gesundheitsdaten sind für Gori unverzichtbar, daher widerrufst du diese Einwilligung, indem du dein Konto löschst (Profil › Konto löschen). Ein Widerruf berührt nicht die Rechtmäßigkeit der bis dahin erfolgten Verarbeitung.
+**Deine Einwilligung.** Bevor die App Gesundheitsdaten speichert, bittet sie um deine ausdrückliche Einwilligung in deren Verarbeitung und Übermittlung ins Ausland (Abschnitt 7). Separat fragt sie, ob du Analyse und Absturzberichte erlaubst. Die Analyse-Einwilligung kannst du jederzeit unter Einstellungen › Datenschutz widerrufen. Gesundheitsdaten sind für Gori unverzichtbar, daher widerrufst du diese Einwilligung, indem du dein Konto löschst (Profil › Konto löschen). Ein Widerruf berührt nicht die Rechtmäßigkeit der bis dahin erfolgten Verarbeitung. Jedes Mal, wenn du eine Einwilligung erteilst oder änderst, speichert die App einen Einwilligungsnachweis auf unserem Server (was du gewählt hast, wann, in welcher Sprache und einen Fingerabdruck der genau angezeigten Texte), damit wir deine Einwilligung nachweisen können. Er enthält keine IP-Adresse und keine Gerätekennung und kann nachträglich nicht geändert werden.
+
+**Nichts vor deiner Einwilligung.** Bis du auf dem ersten Bildschirm einwilligst, sendet die App weder an uns noch an einen Dienstleister personenbezogene Daten und speichert keine Gesundheitsdaten. Sie legt kein Konto an, verbindet sich nicht mit OneSignal, RevenueCat oder Firebase und hält Antworten aus den ersten Bildschirmen nur im Arbeitsspeicher. Einzige Ausnahme ist eine anonyme Prüfung, ob deine App-Version noch unterstützt wird (und, solange die App sich für offline hält, ein anonymer Verbindungstest). Wie jede Internetanfrage zeigen diese unserem Server deine IP-Adresse, enthalten aber keine Konto- oder Gerätekennung.
 
 **Ohne Einwilligung.** Ohne Gesundheits- und Fitnessdaten kann Gori nicht funktionieren, daher ist die App ohne diese Einwilligung nicht nutzbar. Lehnst du die Analyse ab, hat das keinen Einfluss auf die Funktionen.
 
@@ -85,7 +91,7 @@ KI-Antworten können falsch sein und sind **keine medizinische Beratung** (siehe
 
 ## 6. Empfänger
 
-Wir verkaufen oder vermieten deine Daten nicht und geben sie nicht für Werbung weiter. Wir setzen folgende Auftragsverarbeiter ein, die Daten nur nach unserer Weisung und auf Grundlage von Auftragsverarbeitungsverträgen verarbeiten:
+Wir verkaufen oder vermieten deine Daten nicht und geben sie nicht für Werbung weiter. Wir setzen folgende Dienstleister (Auftragsverarbeiter) ein. Sie verarbeiten Daten, um uns ihre Dienste zu erbringen, nach ihren eigenen Nutzungs- und Datenschutzbedingungen. Gesondert unterzeichnete Auftragsverarbeitungsverträge mit ihnen haben wir nicht:
 
 | Anbieter | Zweck | Ort |
 |---|---|---|
@@ -102,17 +108,18 @@ Apple verarbeitet Kauf- und Zahlungsdaten als eigenständiger Verantwortlicher n
 
 Einige Anbieter sitzen außerhalb der Türkei und des Europäischen Wirtschaftsraums (EWR), vor allem in den USA, oder verarbeiten Daten dort.
 
-- **Nutzer im EWR, im Vereinigten Königreich und in der Schweiz:** Übermittlungen stützen sich auf den Angemessenheitsbeschluss der EU-Kommission zum EU-U.S. Data Privacy Framework, sofern der Anbieter zertifiziert ist, sonst auf die Standardvertragsklauseln (Art. 46 DSGVO) in den Verarbeitungsbedingungen des Anbieters.
-- **Nutzer in der Türkei:** Übermittlungen erfolgen nach Art. 9 KVKK und stützen sich auf die Datenschutzzusagen in den Verarbeitungsbedingungen der Anbieter und auf die ausdrückliche Einwilligung, die du in der App gibst, bevor Gesundheitsdaten gespeichert werden.
-- **Nutzer in Brasilien:** Übermittlungen stützen sich auf die nach Art. 33 LGPD zulässigen Mechanismen, einschließlich Standardvertragsklauseln und deiner Einwilligung.
+- **Nutzer im EWR, im Vereinigten Königreich und in der Schweiz:** Übermittlungen stützen sich auf den Angemessenheitsbeschluss der EU-Kommission zum EU-U.S. Data Privacy Framework, sofern der Anbieter zertifiziert ist, sonst auf die Standardvertragsklauseln (Art. 46 DSGVO), sofern die Bedingungen des Anbieters sie enthalten.
+- **Nutzer in der Türkei:** Übermittlungen erfolgen nach Art. 9 KVKK auf Grundlage der **ausdrücklichen Einwilligung**, die du auf dem Einwilligungsbildschirm in einem eigenen Kästchen gibst, bevor Daten dein Gerät verlassen. Mit diesen Anbietern besteht **kein Standardvertrag** nach KVKK, und keine andere Garantie nach Art. 9 ist vorhanden; die Anbieter sind nur an ihre eigenen Nutzungsbedingungen gebunden. Du kannst diese Einwilligung widerrufen, indem du dein Konto löschst (Profil › Konto löschen); ohne diese Anbieter funktioniert die App nicht.
+- **Nutzer in Brasilien:** Übermittlungen stützen sich auf die nach Art. 33 LGPD zulässigen Mechanismen, insbesondere deine spezifische Einwilligung und, sofern die Bedingungen des Anbieters sie enthalten, Standardvertragsklauseln.
 
 ## 8. Speicherdauer
 
-- **Konto-, Profil-, Gesundheits- und Fitnessdaten:** solange dein Konto besteht. Löschst du dein Konto in der App, werden sie sofort aus unserer Datenbank gelöscht.
+- **Konto-, Profil-, Gesundheits- und Fitnessdaten:** solange dein Konto besteht. Löschst du dein Konto in der App, werden sie sofort aus unserer Datenbank gelöscht (außer den Einwilligungsnachweisen, siehe unten).
+- **Einwilligungsnachweise:** solange dein Konto besteht. Löschst du dein Konto, fügen wir einen Nachweis über den Widerruf hinzu und trennen die Nachweise dann von deinem Konto: Bei ihnen bleibt nur ein Einweg-Hash deiner Konto-ID, sodass sie sich noch finden lassen, wenn du uns deine Konto-ID schickst. Wir bewahren sie **3 Jahre** nach der Löschung als Nachweis deiner Einwilligung für den Streitfall auf (Art. 5 Abs. 2 lit. e KVKK), danach werden sie automatisch gelöscht. Sie enthalten keine Gesundheitsdaten.
 - **Technische Löschprotokolle** (welche Einträge gelöscht wurden, damit Geräte und Backups konsistent bleiben): nach 30 Tagen gelöscht.
 - **Backups** unseres Infrastrukturanbieters: werden im Backup-Zyklus des Anbieters überschrieben, spätestens nach 30 Tagen.
 - **Wochenrückblicke:** nach 12 Wochen automatisch gelöscht.
-- **Zähler der Testphase:** Nach der Kontolöschung speichern wir nur einen Einweg-Hash der Gerätekennung und die Zahl der bereits genutzten Gratis-KI-Nachrichten, damit eine Neuinstallation die Testphase nicht zurücksetzt. Er enthält keine Gesundheitsdaten und führt nicht zu deinen gelöschten Daten.
+- **Zähler der Testphase:** Nach der Kontolöschung speichern wir einen Einweg-Hash der Gerätekennung und die Zahl der bereits genutzten Gratis-KI-Nachrichten, damit eine Neuinstallation die Testphase nicht zurücksetzt. Er enthält keine Gesundheitsdaten und führt nicht zu deinen gelöschten Daten.
 - **Kaufdaten bei RevenueCat:** Dein RevenueCat-Kundendatensatz wird bei der Kontolöschung gelöscht. Apple bewahrt Kaufbelege nach eigenen Regeln und gesetzlichen Aufbewahrungspflichten auf.
 - **Benachrichtigungsdaten bei OneSignal:** Dein OneSignal-Nutzerdatensatz wird bei der Kontolöschung gelöscht.
 - **Absturzberichte:** 90 Tage. **Nutzungsanalyse:** höchstens 14 Monate, danach löscht Google sie automatisch.

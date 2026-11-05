@@ -17,6 +17,7 @@ Esta Política de privacidad explica qué datos personales procesa la app de iOS
 > - Las funciones de IA envían a OpenAI los datos necesarios para generar una respuesta. Nunca se envían tu nombre, correo ni datos de contacto, porque no los tenemos.
 > - Sin publicidad, sin seguimiento entre apps o sitios web, y nunca vendemos tus datos.
 > - La analítica de uso y los informes de fallos solo funcionan si los permites.
+> - Hasta que des tu consentimiento en la primera pantalla, la app no envía datos personales ni a nosotros ni a ningún proveedor y no guarda datos de salud, salvo una comprobación anónima de si tu versión de la app sigue siendo compatible.
 > - Puedes eliminar tu cuenta y todos sus datos en cualquier momento desde la app: Perfil › Eliminar cuenta.
 
 ## 1. Responsable del tratamiento
@@ -29,7 +30,7 @@ Contacto para cualquier asunto de privacidad: **[ahmetozgultr@gmail.com](mailto:
 
 ## 2. Cómo funciona tu cuenta
 
-La primera vez que abres Gori, la app crea una **cuenta anónima** en nuestro servidor. Está vinculada a un identificador de dispositivo aleatorio que la app genera y guarda en el llavero (Keychain) de tu dispositivo. No necesitas usuario, contraseña ni correo electrónico.
+Después de que des tu consentimiento en la primera pantalla, la app crea una **cuenta anónima** en nuestro servidor. Está vinculada a un identificador de dispositivo aleatorio que la app genera y guarda en el llavero (Keychain) de tu dispositivo. No necesitas usuario, contraseña ni correo electrónico.
 
 Si eliminas la app y la reinstalas en el mismo dispositivo, ese identificador permite volver a conectarte con tu cuenta y tus datos regresan. Como no hay inicio de sesión con correo, **tus datos no se transfieren al cambiar de dispositivo.**
 
@@ -38,6 +39,8 @@ Si eliminas la app y la reinstalas en el mismo dispositivo, ese identificador pe
 | Categoría | Ejemplos | Origen |
 |---|---|---|
 | Identificadores de cuenta y dispositivo | ID de usuario anónimo, identificador de dispositivo generado por la app, ID de suscripción a notificaciones | generados por la app y nuestros proveedores |
+| Datos de conexión y dispositivo | dirección IP, modelo de dispositivo, versión del sistema operativo, versión de la app | los envía tu dispositivo automáticamente cuando la app se conecta a nuestro servidor (Supabase), OneSignal, RevenueCat y, solo con consentimiento, Firebase |
+| Registros de consentimiento | qué consentimientos diste o cambiaste y cuándo, idioma, versión y huella (hash) de los textos de consentimiento mostrados, versión de la app | la app, cuando das o cambias un consentimiento |
 | Perfil | género, fecha de nacimiento (usamos tu edad), objetivo, nivel de experiencia, unidades, idioma, tema | tú |
 | **Datos de salud y actividad física** | peso corporal, medidas corporales (p. ej., cintura, porcentaje de grasa, masa magra), entrenamientos, ejercicios, series, repeticiones, pesos, descansos y duración, programas, notas, pasos diarios, lesiones o limitaciones que menciones a la IA | tú. Los pasos provienen del sensor de movimiento de tu iPhone. |
 | Contenido del coach de IA | mensajes que envías al coach de IA, resúmenes adjuntos (resumen de entrenamiento, métricas corporales, programa, progreso de fuerza, resumen semanal) y las respuestas | tú y la IA |
@@ -61,9 +64,12 @@ Si eliminas la app y la reinstalas en el mismo dispositivo, ese identificador pe
 | Suscripciones: verificar y restaurar el estado premium | datos de compra, ID de cuenta | contrato (art. 6.1.b), obligación legal (art. 6.1.c) | contrato, obligación legal (art. 5.2.c, ç) |
 | Prevención de abusos: moderación del texto libre enviado a la IA, límites de uso, evitar el uso repetido de la prueba gratuita | entradas de IA, ID de cuenta, hash unidireccional del identificador de dispositivo, número de mensajes gratuitos usados | interés legítimo en un servicio seguro y justo (art. 6.1.f) | interés legítimo (art. 5.2.f) |
 | Informes de fallos y analítica de uso para corregir errores y mejorar la app | diagnóstico, analítica | **consentimiento** (art. 6.1.a) | consentimiento explícito (art. 5.1) |
+| Demostrar que diste tu consentimiento, cuándo y a qué texto | registros de consentimiento | obligación legal de poder demostrar el consentimiento (art. 6.1.c en relación con el art. 7.1) | constitución, ejercicio o defensa de un derecho (art. 5.2.e) |
 | Responder a tus solicitudes y cumplir la ley | tu mensaje, ID de cuenta | obligación legal (art. 6.1.c), interés legítimo (art. 6.1.f) | obligación legal, defensa de derechos (art. 5.2.ç, e) |
 
-**Tu consentimiento.** Antes de guardar cualquier dato de salud, la app te pide el consentimiento explícito para procesarlo y transferirlo al extranjero (sección 7). Por separado te pregunta si permites la analítica y los informes de fallos. Puedes retirar el consentimiento de analítica en cualquier momento en Ajustes › Privacidad. Los datos de salud son esenciales para Gori, así que ese consentimiento se retira eliminando la cuenta (Perfil › Eliminar cuenta). La retirada no afecta al tratamiento anterior.
+**Tu consentimiento.** Antes de guardar cualquier dato de salud, la app te pide el consentimiento explícito para procesarlo y transferirlo al extranjero (sección 7). Por separado te pregunta si permites la analítica y los informes de fallos. Puedes retirar el consentimiento de analítica en cualquier momento en Ajustes › Privacidad. Los datos de salud son esenciales para Gori, así que ese consentimiento se retira eliminando la cuenta (Perfil › Eliminar cuenta). La retirada no afecta al tratamiento anterior. Cada vez que das o cambias un consentimiento, la app guarda un registro de consentimiento en nuestro servidor (qué elegiste, cuándo, en qué idioma y una huella de los textos exactos mostrados) para que podamos demostrar tu consentimiento. No contiene dirección IP ni identificador de dispositivo y no se puede modificar después.
+
+**Nada antes de tu consentimiento.** Hasta que des tu consentimiento en la primera pantalla, la app no envía datos personales ni a nosotros ni a ningún proveedor y no guarda datos de salud. No crea tu cuenta, no se conecta a OneSignal, RevenueCat ni Firebase y guarda las respuestas de las primeras pantallas solo en memoria. La única excepción es una comprobación anónima de si tu versión de la app sigue siendo compatible (y, mientras la app cree que está sin conexión, una prueba de conexión anónima). Como cualquier petición por internet, revelan tu dirección IP a nuestro servidor, pero no llevan ningún identificador de cuenta ni de dispositivo.
 
 **Sin consentimiento.** Gori no puede funcionar sin datos de salud y actividad física, por lo que no puedes usar la app sin ese consentimiento. Rechazar la analítica no afecta a ninguna función.
 
@@ -85,7 +91,7 @@ Las respuestas de la IA pueden ser incorrectas y **no son consejo médico** (ver
 
 ## 6. Destinatarios
 
-No vendemos ni alquilamos tus datos personales ni los compartimos con fines publicitarios. Usamos los siguientes proveedores (encargados del tratamiento), que procesan los datos solo según nuestras instrucciones y bajo acuerdos de tratamiento de datos:
+No vendemos ni alquilamos tus datos personales ni los compartimos con fines publicitarios. Usamos los siguientes proveedores (encargados del tratamiento). Procesan los datos para prestarnos sus servicios, según sus propias condiciones de uso y de protección de datos. No hemos firmado con ellos acuerdos de tratamiento de datos individuales:
 
 | Proveedor | Fin | Ubicación |
 |---|---|---|
@@ -102,18 +108,19 @@ Apple procesa los datos de compra y pago como responsable independiente según s
 
 Algunos proveedores están ubicados fuera de Turquía y del Espacio Económico Europeo (EEE), principalmente en EE. UU., o procesan datos allí.
 
-- **Usuarios del EEE, Reino Unido y Suiza:** las transferencias se basan en la decisión de adecuación de la Comisión Europea para el Marco de Privacidad de Datos UE-EE. UU. cuando el proveedor está certificado, o en las Cláusulas Contractuales Tipo (art. 46 RGPD) de sus condiciones de tratamiento.
-- **Usuarios en Turquía:** las transferencias se realizan conforme al art. 9 de la KVKK y se basan en los compromisos de protección de datos de las condiciones de tratamiento de los proveedores y en el consentimiento explícito que das en la app antes de guardar cualquier dato de salud.
-- **Usuarios en Brasil:** las transferencias se basan en los mecanismos permitidos por el art. 33 de la LGPD, incluidas las cláusulas contractuales tipo y tu consentimiento.
-- **Usuarios en América Latina:** cuando la ley de tu país exige una base específica para transferencias internacionales (por ejemplo, en México, Argentina o Colombia), la transferencia se basa en tu consentimiento y en las garantías contractuales con nuestros proveedores.
+- **Usuarios del EEE, Reino Unido y Suiza:** las transferencias se basan en la decisión de adecuación de la Comisión Europea para el Marco de Privacidad de Datos UE-EE. UU. cuando el proveedor está certificado, o en las Cláusulas Contractuales Tipo (art. 46 RGPD) cuando sus condiciones las incluyen.
+- **Usuarios en Turquía:** las transferencias se realizan conforme al art. 9 de la KVKK sobre la base del **consentimiento explícito** que das en la pantalla de consentimiento, en una casilla aparte, antes de que ningún dato salga de tu dispositivo. Con estos proveedores **no hay ningún contrato tipo** de la KVKK ni ninguna otra garantía del art. 9; los proveedores solo están obligados por sus propias condiciones de uso. Puedes retirar este consentimiento eliminando tu cuenta (Perfil › Eliminar cuenta); la app no puede funcionar sin estos proveedores.
+- **Usuarios en Brasil:** las transferencias se basan en los mecanismos permitidos por el art. 33 de la LGPD, en particular tu consentimiento específico y, cuando las condiciones del proveedor las incluyen, las cláusulas contractuales tipo.
+- **Usuarios en América Latina:** cuando la ley de tu país exige una base específica para transferencias internacionales (por ejemplo, en México, Argentina o Colombia), la transferencia se basa en tu consentimiento.
 
 ## 8. Plazos de conservación
 
-- **Datos de cuenta, perfil, salud y actividad física:** mientras exista tu cuenta. Al eliminar la cuenta en la app, se borran de inmediato de nuestra base de datos.
+- **Datos de cuenta, perfil, salud y actividad física:** mientras exista tu cuenta. Al eliminar la cuenta en la app, se borran de inmediato de nuestra base de datos (salvo los registros de consentimiento, ver abajo).
+- **Registros de consentimiento:** mientras exista tu cuenta. Al eliminar la cuenta añadimos un registro de que retiraste tu consentimiento y después separamos los registros de tu cuenta: solo queda con ellos un hash unidireccional de tu ID de cuenta, para que aún puedan encontrarse si nos envías tu ID de cuenta. Los guardamos **3 años** después de la eliminación como prueba de tu consentimiento en caso de disputa (art. 5.2.e de la KVKK) y luego se borran automáticamente. No contienen datos de salud.
 - **Registros técnicos de borrado** (qué registros se eliminaron, para mantener coherentes los dispositivos y copias): se borran a los 30 días.
 - **Copias de seguridad** del proveedor de infraestructura: se sobrescriben dentro de su ciclo, como máximo 30 días.
 - **Resúmenes semanales:** se borran automáticamente a las 12 semanas.
-- **Contador de la prueba gratuita:** tras eliminar la cuenta guardamos solo un hash unidireccional del identificador de dispositivo y el número de mensajes gratuitos de IA ya usados, para que reinstalar no reinicie la prueba. No contiene datos de salud ni permite llegar a tus datos eliminados.
+- **Contador de la prueba gratuita:** tras eliminar la cuenta guardamos un hash unidireccional del identificador de dispositivo y el número de mensajes gratuitos de IA ya usados, para que reinstalar no reinicie la prueba. No contiene datos de salud ni permite llegar a tus datos eliminados.
 - **Datos de compra en RevenueCat:** tu registro de cliente en RevenueCat se elimina al borrar la cuenta. Apple conserva los registros de compra según su política y la ley.
 - **Datos de notificaciones en OneSignal:** tu registro de usuario en OneSignal se elimina al borrar la cuenta.
 - **Informes de fallos:** 90 días. **Analítica de uso:** máximo 14 meses, después Google la elimina automáticamente.
