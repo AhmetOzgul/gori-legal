@@ -19,7 +19,7 @@ Nein. Gori legt automatisch ein anonymes Konto an, ohne E-Mail und Passwort.
 Nicht automatisch. Dein Konto ist an dein Gerät gebunden. Bei einer Neuinstallation auf demselben Gerät sind deine Daten wieder da.
 
 **Wie kündige ich mein Abo?**
-iOS-Einstellungen › dein Name › Abonnements › Gori. Das Löschen der App oder des Kontos kündigt das Abo nicht.
+iOS-Einstellungen › Apple Account › Abonnements › Gori. Das Löschen der App oder des Kontos kündigt das Abo nicht.
 
 **Wie bekomme ich eine Erstattung?**
 Käufe wickelt Apple ab. Erstattungen beantragst du unter [reportaproblem.apple.com](https://reportaproblem.apple.com).

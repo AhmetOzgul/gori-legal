@@ -48,14 +48,14 @@ Yapay zekâ verilerinin nasıl işlendiği [Gizlilik Politikası]({{ '/tr/privac
 - Girdiğiniz içeriğe ilişkin tüm haklar sizde kalır. Bize yalnızca uygulamayı sunmak için ve Gizlilik Politikası'nda anlatıldığı şekilde saklama ve işleme izni verirsiniz.
 - Hesabınızı istediğiniz an Profil › Hesabı sil ile silebilirsiniz. Silme kalıcıdır ve geri alınamaz. **Hesabı silmek App Store aboneliğini iptal etmez** (bkz. bölüm 6).
 
-## 6. Premium abonelik
+## 6. Premium abonelik {#subscriptions}
 
 - Bazı özellikler ücretli **Gori Premium** aboneliği gerektirir. Fiyatlar, süreler ve dahil özellikler satın almadan önce uygulamada gösterilir.
-- Satın almalar Apple App Store üzerinden yapılır ve Apple Hesabınıza faturalandırılır. **Satıcı Apple'dır.** Ödeme, faturalandırma ve iadelerde Apple'ın koşulları geçerlidir.
+- Satın almalar Apple App Store üzerinden yapılır, faturalandırılır ve Apple Hesabınızdan tahsil edilir. Ödeme, faturalandırma ve iadelerde Apple'ın koşulları geçerlidir.
 - **Abonelikler otomatik yenilenir.** Dönem bitmeden en az 24 saat önce iptal etmezseniz abonelik her dönemin sonunda o anki fiyattan yenilenir ve ücret, yenilemeden önceki 24 saat içinde Apple Hesabınızdan alınır.
-- Aboneliğinizi istediğiniz zaman **iOS Ayarlar › adınız › Abonelikler** bölümünden yönetebilir veya iptal edebilirsiniz. İptal, mevcut dönemin sonunda geçerli olur. Uygulamayı veya Gori hesabınızı silmek aboneliği iptal etmez.
+- Aboneliğinizi istediğiniz zaman **iOS Ayarlar › Apple Hesabı › Abonelikler** bölümünden yönetebilir veya iptal edebilirsiniz. İptal, mevcut dönemin sonunda geçerli olur. Uygulamayı veya Gori hesabınızı silmek aboneliği iptal etmez.
 - Ücretsiz deneme sunuluyorsa, abonelik satın aldığınızda denemenin kullanılmayan kısmı sona erer. Deneme bitmeden iptal etmezseniz abonelik başlar ve ücret alınır.
-- **İadeler** Apple tarafından kendi politikalarına göre yapılır ([reportaproblem.apple.com](https://reportaproblem.apple.com)). Satıcı Apple olduğu için Apple'a karşı sahip olduğunuz yasal cayma ve tüketici haklarınız saklıdır.
+- **Cayma hakkı ve iadeler:** Premium hemen başlayan dijital bir hizmet olduğu için cayma hakkı kullanılamaz. İadeler Apple tarafından kendi politikalarına göre [reportaproblem.apple.com](https://reportaproblem.apple.com) üzerinden yapılır. Diğer emredici tüketici haklarınız saklıdır.
 - Abonelik fiyatlarını veya özelliklerini değiştirebiliriz. Fiyat artışlarını Apple kendi kurallarına göre size bildirir ve değişiklik uygulanmadan önce iptal edebilirsiniz.
 - Premium erişiminiz sona ererse (örneğin iptal sonrası) oluşturduğunuz veriler hesabınızda kalır, ancak premium özellikler kullanılamaz.
 

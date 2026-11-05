@@ -19,7 +19,7 @@ Hayır. Gori otomatik olarak anonim bir hesap oluşturur. E-posta veya şifre yo
 Otomatik olarak taşınmaz. Hesabınız cihazınıza bağlıdır. Uygulamayı aynı cihaza yeniden yüklerseniz verileriniz geri gelir.
 
 **Aboneliğimi nasıl iptal ederim?**
-iOS Ayarlar › adınız › Abonelikler › Gori. Uygulamayı veya hesabınızı silmek aboneliği iptal etmez.
+iOS Ayarlar › Apple Hesabı › Abonelikler › Gori. Uygulamayı veya hesabınızı silmek aboneliği iptal etmez.
 
 **İadeyi nasıl alırım?**
 Satın almaları Apple yönetir. İadeyi [reportaproblem.apple.com](https://reportaproblem.apple.com) adresinden talep edebilirsiniz.

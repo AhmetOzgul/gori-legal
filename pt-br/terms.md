@@ -48,14 +48,14 @@ O tratamento dos dados de IA é explicado na [Política de Privacidade]({{ '/pt-
 - Você mantém todos os direitos sobre o conteúdo que insere. Você nos autoriza a armazená-lo e tratá-lo apenas para prestar o app, conforme a Política de Privacidade.
 - Você pode excluir sua conta a qualquer momento em Perfil › Excluir conta. A exclusão é definitiva. **Excluir a conta não cancela uma assinatura da App Store** (veja a seção 6).
 
-## 6. Assinatura Premium
+## 6. Assinatura Premium {#subscriptions}
 
 - Alguns recursos exigem uma assinatura paga do **Gori Premium**. Preços, períodos e recursos são exibidos no app antes da compra.
-- As compras são feitas pela App Store da Apple e cobradas na sua Conta Apple. **A vendedora é a Apple.** Pagamento, cobrança e reembolsos seguem os termos da Apple.
+- As compras são feitas e faturadas pela App Store da Apple e cobradas na sua Conta Apple. Pagamento, cobrança e reembolsos seguem os termos da Apple.
 - **As assinaturas são renovadas automaticamente** ao fim de cada período pelo preço vigente, a menos que você cancele com pelo menos 24 horas de antecedência. A cobrança ocorre nas 24 horas anteriores à renovação.
-- Você pode gerenciar ou cancelar a assinatura a qualquer momento em **Ajustes do iOS › seu nome › Assinaturas**. O cancelamento vale ao fim do período atual. Apagar o app ou sua conta do Gori não cancela a assinatura.
+- Você pode gerenciar ou cancelar a assinatura a qualquer momento em **Ajustes do iOS › Conta Apple › Assinaturas**. O cancelamento vale ao fim do período atual. Apagar o app ou sua conta do Gori não cancela a assinatura.
 - Se houver teste gratuito, a parte não usada é perdida ao comprar uma assinatura. Se você não cancelar antes do fim do teste, a assinatura paga começa.
-- **Reembolsos** são tratados pela Apple conforme suas políticas ([reportaproblem.apple.com](https://reportaproblem.apple.com)). Seus direitos legais de arrependimento e de consumidor perante a Apple como vendedora não são afetados.
+- **Direito de arrependimento e reembolsos:** o Premium é um serviço digital que começa na hora, por isso o direito de arrependimento não se aplica. Reembolsos são feitos pela Apple conforme suas políticas em [reportaproblem.apple.com](https://reportaproblem.apple.com). Seus demais direitos obrigatórios de consumidor não são afetados.
 - Podemos alterar preços ou recursos. A Apple avisará sobre aumentos de preço conforme suas regras, e você pode cancelar antes que se apliquem.
 - Se você perder o acesso premium (por exemplo, após cancelar), seus dados continuam na conta, mas os recursos premium ficam indisponíveis.
 

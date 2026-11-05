@@ -19,7 +19,7 @@ No. Gori creates an anonymous account automatically. There is no e-mail or passw
 Not automatically. Your account is linked to your device. Reinstalling the app on the same device brings your data back.
 
 **How do I cancel my subscription?**
-Go to iOS Settings › your name › Subscriptions › Gori. Deleting the app or your account does not cancel the subscription.
+Go to iOS Settings › Apple Account › Subscriptions › Gori. Deleting the app or your account does not cancel the subscription.
 
 **How do I get a refund?**
 Purchases are handled by Apple. Request a refund at [reportaproblem.apple.com](https://reportaproblem.apple.com).

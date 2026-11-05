@@ -48,14 +48,14 @@ Wie KI-Daten verarbeitet werden, steht in der [Datenschutzerklärung]({{ '/de/pr
 - Alle Rechte an deinen Inhalten bleiben bei dir. Du erlaubst uns nur, sie zur Bereitstellung der App zu speichern und zu verarbeiten, wie in der Datenschutzerklärung beschrieben.
 - Du kannst dein Konto jederzeit unter Profil › Konto löschen löschen. Die Löschung ist endgültig. **Die Kontolöschung kündigt kein App-Store-Abo** (siehe Abschnitt 6).
 
-## 6. Premium-Abonnement
+## 6. Premium-Abonnement {#subscriptions}
 
 - Einige Funktionen erfordern ein kostenpflichtiges **Gori Premium**-Abo. Preise, Laufzeiten und Leistungen werden vor dem Kauf in der App angezeigt.
-- Käufe erfolgen über den App Store von Apple und werden deinem Apple Account belastet. **Verkäufer ist Apple.** Für Zahlung, Abrechnung und Erstattungen gelten Apples Bedingungen.
+- Käufe werden über den App Store von Apple abgewickelt und abgerechnet und deinem Apple Account belastet. Für Zahlung, Abrechnung und Erstattungen gelten Apples Bedingungen.
 - **Abos verlängern sich automatisch** zum Ende jeder Laufzeit zum dann gültigen Preis, sofern du nicht mindestens 24 Stunden vor Ablauf kündigst. Die Belastung erfolgt innerhalb von 24 Stunden vor der Verlängerung.
-- Verwalten oder kündigen kannst du jederzeit unter **iOS-Einstellungen › dein Name › Abonnements**. Die Kündigung wirkt zum Ende der laufenden Periode. Das Löschen der App oder deines Gori-Kontos kündigt das Abo nicht.
+- Verwalten oder kündigen kannst du jederzeit unter **iOS-Einstellungen › Apple Account › Abonnements**. Die Kündigung wirkt zum Ende der laufenden Periode. Das Löschen der App oder deines Gori-Kontos kündigt das Abo nicht.
 - Wird eine kostenlose Testphase angeboten, verfällt ihr ungenutzter Teil beim Kauf eines Abos. Kündigst du nicht vor ihrem Ende, beginnt das kostenpflichtige Abo.
-- **Erstattungen** wickelt Apple nach eigenen Richtlinien ab ([reportaproblem.apple.com](https://reportaproblem.apple.com)). Gesetzliche Widerrufs- und Verbraucherrechte gegenüber Apple als Verkäufer bleiben unberührt.
+- **Widerrufsrecht und Erstattungen:** Premium ist ein digitaler Dienst, der sofort beginnt, daher gilt kein Widerrufsrecht. Erstattungen wickelt Apple nach eigenen Richtlinien unter [reportaproblem.apple.com](https://reportaproblem.apple.com) ab. Deine übrigen zwingenden Verbraucherrechte bleiben unberührt.
 - Wir können Preise oder Leistungen ändern. Über Preiserhöhungen informiert Apple nach seinen Regeln, und du kannst vorher kündigen.
 - Endet Premium (z. B. nach Kündigung), bleiben deine Daten erhalten, Premium-Funktionen sind aber nicht mehr verfügbar.
 

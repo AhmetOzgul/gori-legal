@@ -48,14 +48,14 @@ How AI data is processed is explained in the [Privacy Policy]({{ '/en/privacy/' 
 - You keep all rights to the content you enter. You allow us to store and process it only to provide the app, as described in the Privacy Policy.
 - You can delete your account at any time in Profile › Delete account. Deletion is permanent and cannot be undone. **Deleting your account does not cancel an App Store subscription** (see section 6).
 
-## 6. Premium subscriptions
+## 6. Premium subscriptions {#subscriptions}
 
 - Some features need a paid **Gori Premium** subscription. Prices, periods and included features are shown in the app before you buy.
-- Purchases are made through Apple's App Store and charged to your Apple Account. **Apple is the seller.** Apple's terms apply to payment, billing and refunds.
+- Purchases are made and billed through the Apple App Store and charged to your Apple Account. Payment, billing and refunds follow Apple's terms.
 - **Subscriptions renew automatically** at the end of each period at the then-current price unless you cancel at least 24 hours before the period ends. Your Apple Account is charged within the 24 hours before renewal.
-- You can manage or cancel your subscription at any time in **iOS Settings › your name › Subscriptions**. Cancellation takes effect at the end of the current period. Deleting the app or your Gori account does not cancel the subscription.
+- You can manage or cancel your subscription at any time in **iOS Settings › Apple Account › Subscriptions**. Cancellation takes effect at the end of the current period. Deleting the app or your Gori account does not cancel the subscription.
 - If a free trial is offered, any unused part of it ends when you buy a subscription. If you do not cancel before the trial ends, the subscription starts and you are charged.
-- **Refunds** are handled by Apple under its policies ([reportaproblem.apple.com](https://reportaproblem.apple.com)). Any statutory withdrawal and consumer rights you have against Apple as the seller are not affected.
+- **Right of withdrawal and refunds:** Premium is a digital service that starts right away, so the right of withdrawal does not apply. Refunds are handled by Apple under its policies at [reportaproblem.apple.com](https://reportaproblem.apple.com). Your other mandatory consumer rights are not affected.
 - We may change subscription prices or features. Apple will tell you about price increases as its rules require, and you can cancel before the change applies.
 - If you lose premium access (for example after a cancellation), the data you created stays in your account, but premium features become unavailable.
 

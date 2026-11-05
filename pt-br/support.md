@@ -19,7 +19,7 @@ Não. O Gori cria uma conta anônima automaticamente, sem e-mail nem senha.
 Não automaticamente. Sua conta fica vinculada ao seu dispositivo. Se você reinstalar o app no mesmo dispositivo, seus dados voltam.
 
 **Como cancelo a assinatura?**
-Ajustes do iOS › seu nome › Assinaturas › Gori. Apagar o app ou a conta não cancela a assinatura.
+Ajustes do iOS › Conta Apple › Assinaturas › Gori. Apagar o app ou a conta não cancela a assinatura.
 
 **Como peço reembolso?**
 As compras são feitas pela Apple. Solicite em [reportaproblem.apple.com](https://reportaproblem.apple.com).

@@ -19,7 +19,7 @@ No. Gori crea automáticamente una cuenta anónima, sin correo ni contraseña.
 No automáticamente. Tu cuenta está vinculada a tu dispositivo. Si reinstalas la app en el mismo dispositivo, tus datos regresan.
 
 **¿Cómo cancelo la suscripción?**
-Ajustes de iOS › tu nombre › Suscripciones › Gori. Eliminar la app o la cuenta no cancela la suscripción.
+Ajustes de iOS › Cuenta de Apple › Suscripciones › Gori. Eliminar la app o la cuenta no cancela la suscripción.
 
 **¿Cómo pido un reembolso?**
 Apple gestiona las compras. Solicítalo en [reportaproblem.apple.com](https://reportaproblem.apple.com).
