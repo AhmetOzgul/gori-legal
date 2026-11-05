@@ -48,9 +48,9 @@ Se você apagar o app e instalá-lo de novo no mesmo dispositivo, esse identific
 | Dados de notificações | permissão de notificações, horário do lembrete, fuso horário, idioma, versão do app | seu dispositivo e ajustes |
 | Dados de compra | status da assinatura, produto, datas de compra e renovação, identificadores de transação da loja. Nunca recebemos dados do seu cartão ou pagamento. | Apple, por meio da RevenueCat |
 | Diagnóstico (só com consentimento) | relatórios de falhas, modelo do dispositivo, versão do sistema e do app, registros de erro sem conteúdo pessoal | o app |
-| Análise de uso (só com consentimento) | eventos do app como "treino concluído" ou "tela exibida", idioma do app e do dispositivo, status premium | o app |
+| Análise de uso (só com consentimento) | eventos do app como "treino concluído" ou "tela exibida", idioma do app e do dispositivo, status premium, país (derivado do endereço IP) | o app |
 
-**Não coletamos:** nome, e-mail, telefone, localização precisa ou aproximada, contatos, fotos, identificador de publicidade (IDFA) nem dados do app Saúde da Apple.
+**Não coletamos:** nome, e-mail, telefone, localização precisa ou aproximada (o Analytics deduz só o país a partir do seu endereço IP, e só com consentimento), contatos, fotos, identificador de publicidade (IDFA) nem dados do app Saúde da Apple.
 
 **Armazenado só no seu dispositivo:** o histórico do chat com o coach de IA e os dados do widget. As mensagens ao coach passam pelo nosso servidor até a OpenAI para gerar a resposta (veja a seção 5), mas o histórico em si não é armazenado no nosso servidor.
 
@@ -91,7 +91,7 @@ As respostas da IA podem estar erradas e **não são aconselhamento médico** (v
 
 ## 6. Com quem compartilhamos
 
-Não vendemos nem alugamos seus dados pessoais e não os compartilhamos para publicidade. Usamos os seguintes fornecedores (operadores). Eles tratam os dados para nos prestar seus serviços, conforme seus próprios termos de uso e de proteção de dados. Não assinamos contratos de tratamento de dados individuais com eles:
+Não vendemos nem alugamos seus dados pessoais e não os compartilhamos para publicidade. Usamos os seguintes fornecedores (operadores). Exceto a Apple (veja abaixo), eles tratam os dados só para nos prestar seus serviços, sob contratos de tratamento de dados que fazem parte dos seus termos de uso:
 
 | Fornecedor | Finalidade | Local |
 |---|---|---|
@@ -108,9 +108,9 @@ A Apple trata os dados de compra e pagamento como controladora independente, con
 
 Alguns fornecedores ficam fora do Brasil, da Turquia e do Espaço Econômico Europeu (EEE), principalmente nos EUA, ou tratam dados lá.
 
-- **Usuários no Brasil:** as transferências se baseiam nos mecanismos do art. 33 da LGPD, em especial o seu consentimento específico e destacado (art. 33, VIII) e, quando os termos do fornecedor as incluem, cláusulas contratuais padrão.
-- **Usuários no EEE, Reino Unido e Suíça:** as transferências se baseiam na decisão de adequação da Comissão Europeia para o EU-U.S. Data Privacy Framework, quando o fornecedor é certificado, ou nas Cláusulas Contratuais Padrão (art. 46 RGPD), quando os termos do fornecedor as incluem.
-- **Usuários na Turquia:** as transferências seguem o art. 9 da KVKK com base no **consentimento explícito** que você dá na tela de consentimento, em uma caixa separada, antes que qualquer dado saia do seu dispositivo. Com esses fornecedores **não há contrato padrão** da KVKK nem outra garantia do art. 9; os fornecedores estão vinculados apenas aos seus próprios termos de uso. Você pode revogar esse consentimento excluindo sua conta (Perfil › Excluir conta); o app não funciona sem esses fornecedores.
+- **Usuários no Brasil:** as transferências se baseiam nos mecanismos do art. 33 da LGPD, em especial o seu consentimento específico e destacado (art. 33, VIII) e as cláusulas contratuais padrão dos contratos de tratamento de dados dos fornecedores.
+- **Usuários no EEE, Reino Unido e Suíça:** as transferências se baseiam na decisão de adequação da Comissão Europeia para o EU-U.S. Data Privacy Framework, quando o fornecedor é certificado, ou nas Cláusulas Contratuais Padrão (art. 46 RGPD) dos contratos de tratamento de dados dos fornecedores.
+- **Usuários na Turquia:** as transferências seguem o art. 9 da KVKK com base no **consentimento explícito** que você dá na tela de consentimento, em uma caixa separada, antes que qualquer dado saia do seu dispositivo. Com esses fornecedores **não há contrato padrão** da KVKK nem outra garantia do art. 9. Os contratos de tratamento de dados os obrigam a proteger os dados, mas não são uma garantia do art. 9. Você pode revogar esse consentimento excluindo sua conta (Perfil › Excluir conta); o app não funciona sem esses fornecedores.
 
 ## 8. Por quanto tempo guardamos
 

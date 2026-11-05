@@ -48,9 +48,9 @@ If you delete the app and install it again on the same device, the Keychain iden
 | Notification data | whether notifications are allowed, reminder time, time zone, language, app version | your device and settings |
 | Purchase data | subscription status, product, purchase and renewal dates, store transaction identifiers. We never receive your card or payment details. | Apple via RevenueCat |
 | Diagnostics (only with consent) | crash reports, device model, operating system version, app version, error logs without personal content | the app |
-| Usage analytics (only with consent) | app events such as "workout completed" or "screen viewed", app and device language, premium status | the app |
+| Usage analytics (only with consent) | app events such as "workout completed" or "screen viewed", app and device language, premium status, country (derived from the IP address) | the app |
 
-**What we do not collect:** name, e-mail address, phone number, precise or approximate location, contacts, photos, your advertising identifier (IDFA), or data from Apple Health.
+**What we do not collect:** name, e-mail address, phone number, precise or approximate location (Analytics derives only the country from your IP address, and only with consent), contacts, photos, your advertising identifier (IDFA), or data from Apple Health.
 
 **Stored only on your device:** your AI coach chat history and your widget data. Coach messages do pass through our server to OpenAI to produce an answer (see section 5), but the conversation history itself is not stored on our server.
 
@@ -91,7 +91,7 @@ AI answers can be wrong. They are **not medical advice** (see the [Terms of Use]
 
 ## 6. Who receives your data
 
-We do not sell or rent your personal data, and we do not share it for advertising. We use the following service providers (data processors). They process data to provide their services to us, under their own terms of service and data protection terms. We have not signed individual data processing agreements with them:
+We do not sell or rent your personal data, and we do not share it for advertising. We use the following service providers (data processors). Except Apple (see below), they process data only to provide their services to us, under data processing agreements that are part of their terms of service:
 
 | Provider | Purpose | Location |
 |---|---|---|
@@ -108,9 +108,9 @@ Apple processes purchase and payment data as an independent controller under its
 
 Some of the providers above are located, or process data, outside Türkiye and outside the European Economic Area (EEA), mainly in the USA.
 
-- **For users in the EEA, the UK and Switzerland:** transfers rely on the European Commission's adequacy decision for the EU-U.S. Data Privacy Framework where the provider is certified under it, or on the Standard Contractual Clauses (Art. 46 GDPR) where the provider's terms include them.
-- **For users in Türkiye:** personal data is transferred abroad under Article 9 KVKK on the basis of the **explicit consent** you give on the consent screen, in a separate box, before any data leaves your device. We have **no standard contract** approved under KVKK with these providers, and no other safeguard under Article 9 is in place; the providers are bound only by their own terms of service. You can withdraw this consent by deleting your account (Profile › Delete account); the app cannot work without these providers.
-- **For users in Brazil:** transfers rely on the mechanisms allowed by Article 33 of the LGPD, in particular your specific consent and, where the provider's terms include them, standard contractual clauses.
+- **For users in the EEA, the UK and Switzerland:** transfers rely on the European Commission's adequacy decision for the EU-U.S. Data Privacy Framework where the provider is certified under it, or on the Standard Contractual Clauses (Art. 46 GDPR) included in the providers' data processing agreements.
+- **For users in Türkiye:** personal data is transferred abroad under Article 9 KVKK on the basis of the **explicit consent** you give on the consent screen, in a separate box, before any data leaves your device. We have **no standard contract** approved under KVKK with these providers, and no other safeguard under Article 9 is in place. Their data processing agreements oblige them to protect the data, but they are not a safeguard under Article 9. You can withdraw this consent by deleting your account (Profile › Delete account); the app cannot work without these providers.
+- **For users in Brazil:** transfers rely on the mechanisms allowed by Article 33 of the LGPD, in particular your specific consent and the standard contractual clauses in the providers' data processing agreements.
 
 ## 8. How long we keep data
 

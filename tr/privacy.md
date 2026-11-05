@@ -48,9 +48,9 @@ Uygulamayı aynı cihazda silip yeniden yüklerseniz, uygulama bu tanımlayıcı
 | Bildirim verileri | bildirim izni, hatırlatma saati, saat dilimi, dil, uygulama sürümü | cihazınız ve ayarlarınız |
 | Satın alma verileri | abonelik durumu, ürün, satın alma ve yenileme tarihleri, mağaza işlem kimlikleri. Kart veya ödeme bilgileriniz bize hiç ulaşmaz. | RevenueCat aracılığıyla Apple |
 | Tanılama verileri (yalnızca rızayla) | çökme raporları, cihaz modeli, işletim sistemi sürümü, uygulama sürümü, kişisel içerik barındırmayan hata kayıtları | uygulama |
-| Kullanım analitiği (yalnızca rızayla) | "antrenman tamamlandı", "ekran görüntülendi" gibi uygulama olayları, uygulama ve cihaz dili, premium durumu | uygulama |
+| Kullanım analitiği (yalnızca rızayla) | "antrenman tamamlandı", "ekran görüntülendi" gibi uygulama olayları, uygulama ve cihaz dili, premium durumu, ülke (IP adresinden çıkarılır) | uygulama |
 
-**Toplamadığımız veriler:** ad, e-posta adresi, telefon numarası, kesin veya yaklaşık konum, rehber, fotoğraflar, reklam tanımlayıcınız (IDFA) ve Apple Sağlık verileri.
+**Toplamadığımız veriler:** ad, e-posta adresi, telefon numarası, kesin veya yaklaşık konum (Analytics, yalnızca rızanızla ve IP adresinizden yalnızca ülkeyi çıkarır), rehber, fotoğraflar, reklam tanımlayıcınız (IDFA) ve Apple Sağlık verileri.
 
 **Yalnızca cihazınızda tutulanlar:** yapay zekâ koçu sohbet geçmişiniz ve widget verileriniz. Koç mesajları cevap üretilmesi için sunucumuz üzerinden OpenAI'a iletilir (bkz. bölüm 5), ancak sohbet geçmişinin kendisi sunucumuzda saklanmaz.
 
@@ -93,7 +93,7 @@ Yapay zekâ cevapları hatalı olabilir ve **tıbbi tavsiye değildir** (bkz. [K
 
 ## 6. Kişisel verilerin aktarıldığı taraflar
 
-Kişisel verilerinizi satmayız, kiralamayız ve reklam amacıyla paylaşmayız. Aşağıdaki hizmet sağlayıcılarla (veri işleyenler) çalışırız. Bu sağlayıcılar verileri bize hizmetlerini sunmak için, kendi kullanım koşulları ve veri koruma koşulları çerçevesinde işler. Kendileriyle ayrıca imzalanmış bir veri işleme sözleşmemiz yoktur:
+Kişisel verilerinizi satmayız, kiralamayız ve reklam amacıyla paylaşmayız. Aşağıdaki hizmet sağlayıcılarla (veri işleyenler) çalışırız. Apple dışındaki bu sağlayıcılar (aşağıya bakın) verileri yalnızca bize hizmetlerini sunmak için, kullanım koşullarının parçası olan veri işleme sözleşmeleri çerçevesinde işler:
 
 | Sağlayıcı | Amaç | Konum |
 |---|---|---|
@@ -110,9 +110,9 @@ Apple, satın alma ve ödeme verilerini kendi gizlilik politikası kapsamında b
 
 Yukarıdaki sağlayıcıların bir kısmı Türkiye ve Avrupa Ekonomik Alanı (AEA) dışında, ağırlıklı olarak ABD'de bulunur veya verileri orada işler.
 
-- **Türkiye'deki kullanıcılar için:** kişisel veriler KVKK md. 9 kapsamında, herhangi bir veri cihazınızdan çıkmadan önce rıza ekranında ayrı bir kutuyla verdiğiniz **açık rızaya** dayanılarak yurt dışına aktarılır. Bu sağlayıcılarla KVKK kapsamında **standart sözleşme imzalanmamıştır** ve md. 9'daki diğer güvencelerden hiçbiri mevcut değildir. Sağlayıcılar yalnızca kendi kullanım koşullarıyla bağlıdır. Bu rızayı hesabınızı silerek (Profil › Hesabı sil) geri alabilirsiniz. Uygulama bu sağlayıcılar olmadan çalışamaz.
-- **AEA, Birleşik Krallık ve İsviçre'deki kullanıcılar için:** aktarımlar, sağlayıcı sertifikalıysa Avrupa Komisyonu'nun AB-ABD Veri Gizliliği Çerçevesi (Data Privacy Framework) yeterlilik kararına, değilse sağlayıcının koşulları içeriyorsa Standart Sözleşme Maddelerine (GDPR md. 46) dayanır.
-- **Brezilya'daki kullanıcılar için:** aktarımlar LGPD md. 33'ün izin verdiği mekanizmalara, özellikle özel rızanıza ve sağlayıcının koşulları içeriyorsa standart sözleşme maddelerine dayanır.
+- **Türkiye'deki kullanıcılar için:** kişisel veriler KVKK md. 9 kapsamında, herhangi bir veri cihazınızdan çıkmadan önce rıza ekranında ayrı bir kutuyla verdiğiniz **açık rızaya** dayanılarak yurt dışına aktarılır. Bu sağlayıcılarla KVKK kapsamında **standart sözleşme imzalanmamıştır** ve md. 9'daki diğer güvencelerden hiçbiri mevcut değildir. Sağlayıcıların veri işleme sözleşmeleri onları verileri korumakla yükümlü kılar, ancak md. 9 kapsamında bir güvence değildir. Bu rızayı hesabınızı silerek (Profil › Hesabı sil) geri alabilirsiniz. Uygulama bu sağlayıcılar olmadan çalışamaz.
+- **AEA, Birleşik Krallık ve İsviçre'deki kullanıcılar için:** aktarımlar, sağlayıcı sertifikalıysa Avrupa Komisyonu'nun AB-ABD Veri Gizliliği Çerçevesi (Data Privacy Framework) yeterlilik kararına, değilse sağlayıcıların veri işleme sözleşmelerindeki Standart Sözleşme Maddelerine (GDPR md. 46) dayanır.
+- **Brezilya'daki kullanıcılar için:** aktarımlar LGPD md. 33'ün izin verdiği mekanizmalara, özellikle özel rızanıza ve sağlayıcıların veri işleme sözleşmelerindeki standart sözleşme maddelerine dayanır.
 
 ## 8. Saklama süreleri
 

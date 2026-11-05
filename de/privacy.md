@@ -48,9 +48,9 @@ Wenn du die App auf demselben Gerät löschst und neu installierst, verbindet di
 | Benachrichtigungsdaten | Benachrichtigungserlaubnis, Erinnerungszeit, Zeitzone, Sprache, App-Version | dein Gerät und deine Einstellungen |
 | Kaufdaten | Abo-Status, Produkt, Kauf- und Verlängerungsdatum, Store-Transaktionskennungen. Karten- oder Zahlungsdaten erhalten wir nie. | Apple über RevenueCat |
 | Diagnosedaten (nur mit Einwilligung) | Absturzberichte, Gerätemodell, Betriebssystem- und App-Version, Fehlerprotokolle ohne persönliche Inhalte | die App |
-| Nutzungsanalyse (nur mit Einwilligung) | App-Ereignisse wie „Workout abgeschlossen“ oder „Bildschirm angezeigt“, App- und Gerätesprache, Premium-Status | die App |
+| Nutzungsanalyse (nur mit Einwilligung) | App-Ereignisse wie „Workout abgeschlossen“ oder „Bildschirm angezeigt“, App- und Gerätesprache, Premium-Status, Land (aus der IP-Adresse abgeleitet) | die App |
 
-**Nicht erhoben:** Name, E-Mail-Adresse, Telefonnummer, genauer oder ungefährer Standort, Kontakte, Fotos, Werbe-ID (IDFA) und Daten aus Apple Health.
+**Nicht erhoben:** Name, E-Mail-Adresse, Telefonnummer, genauer oder ungefährer Standort (Analytics leitet aus deiner IP-Adresse nur das Land ab, und nur mit Einwilligung), Kontakte, Fotos, Werbe-ID (IDFA) und Daten aus Apple Health.
 
 **Nur auf deinem Gerät gespeichert:** dein Chatverlauf mit dem KI-Coach und deine Widget-Daten. Coach-Nachrichten werden zur Beantwortung über unseren Server an OpenAI weitergeleitet (siehe Abschnitt 5), der Verlauf selbst wird aber nicht auf unserem Server gespeichert.
 
@@ -91,7 +91,7 @@ KI-Antworten können falsch sein und sind **keine medizinische Beratung** (siehe
 
 ## 6. Empfänger
 
-Wir verkaufen oder vermieten deine Daten nicht und geben sie nicht für Werbung weiter. Wir setzen folgende Dienstleister (Auftragsverarbeiter) ein. Sie verarbeiten Daten, um uns ihre Dienste zu erbringen, nach ihren eigenen Nutzungs- und Datenschutzbedingungen. Gesondert unterzeichnete Auftragsverarbeitungsverträge mit ihnen haben wir nicht:
+Wir verkaufen oder vermieten deine Daten nicht und geben sie nicht für Werbung weiter. Wir setzen folgende Dienstleister (Auftragsverarbeiter) ein. Außer Apple (siehe unten) verarbeiten sie Daten nur, um uns ihre Dienste zu erbringen, auf Grundlage von Auftragsverarbeitungsverträgen, die Teil ihrer Nutzungsbedingungen sind:
 
 | Anbieter | Zweck | Ort |
 |---|---|---|
@@ -108,9 +108,9 @@ Apple verarbeitet Kauf- und Zahlungsdaten als eigenständiger Verantwortlicher n
 
 Einige Anbieter sitzen außerhalb der Türkei und des Europäischen Wirtschaftsraums (EWR), vor allem in den USA, oder verarbeiten Daten dort.
 
-- **Nutzer im EWR, im Vereinigten Königreich und in der Schweiz:** Übermittlungen stützen sich auf den Angemessenheitsbeschluss der EU-Kommission zum EU-U.S. Data Privacy Framework, sofern der Anbieter zertifiziert ist, sonst auf die Standardvertragsklauseln (Art. 46 DSGVO), sofern die Bedingungen des Anbieters sie enthalten.
-- **Nutzer in der Türkei:** Übermittlungen erfolgen nach Art. 9 KVKK auf Grundlage der **ausdrücklichen Einwilligung**, die du auf dem Einwilligungsbildschirm in einem eigenen Kästchen gibst, bevor Daten dein Gerät verlassen. Mit diesen Anbietern besteht **kein Standardvertrag** nach KVKK, und keine andere Garantie nach Art. 9 ist vorhanden; die Anbieter sind nur an ihre eigenen Nutzungsbedingungen gebunden. Du kannst diese Einwilligung widerrufen, indem du dein Konto löschst (Profil › Konto löschen); ohne diese Anbieter funktioniert die App nicht.
-- **Nutzer in Brasilien:** Übermittlungen stützen sich auf die nach Art. 33 LGPD zulässigen Mechanismen, insbesondere deine spezifische Einwilligung und, sofern die Bedingungen des Anbieters sie enthalten, Standardvertragsklauseln.
+- **Nutzer im EWR, im Vereinigten Königreich und in der Schweiz:** Übermittlungen stützen sich auf den Angemessenheitsbeschluss der EU-Kommission zum EU-U.S. Data Privacy Framework, sofern der Anbieter zertifiziert ist, sonst auf die Standardvertragsklauseln (Art. 46 DSGVO) in den Auftragsverarbeitungsverträgen der Anbieter.
+- **Nutzer in der Türkei:** Übermittlungen erfolgen nach Art. 9 KVKK auf Grundlage der **ausdrücklichen Einwilligung**, die du auf dem Einwilligungsbildschirm in einem eigenen Kästchen gibst, bevor Daten dein Gerät verlassen. Mit diesen Anbietern besteht **kein Standardvertrag** nach KVKK, und keine andere Garantie nach Art. 9 ist vorhanden. Ihre Auftragsverarbeitungsverträge verpflichten sie zum Schutz der Daten, sind aber keine Garantie nach Art. 9. Du kannst diese Einwilligung widerrufen, indem du dein Konto löschst (Profil › Konto löschen); ohne diese Anbieter funktioniert die App nicht.
+- **Nutzer in Brasilien:** Übermittlungen stützen sich auf die nach Art. 33 LGPD zulässigen Mechanismen, insbesondere deine spezifische Einwilligung und die Standardvertragsklauseln in den Auftragsverarbeitungsverträgen der Anbieter.
 
 ## 8. Speicherdauer
 
