@@ -8,7 +8,7 @@ permalink: /tr/support/
 
 # Destek
 
-Soru, hata bildirimi veya fikir mi var? **[ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com)** adresine yazın ya da uygulamada Ayarlar › Geri bildirim'i kullanın. Genellikle birkaç iş günü içinde dönüş yaparız.
+Soru, hata bildirimi veya fikir mi var? **[ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com)** adresine yazın ya da uygulamada Ayarlar › Geri bildirim gönder'i kullanın. Genellikle birkaç iş günü içinde dönüş yaparız.
 
 ## Sık sorulan sorular
 

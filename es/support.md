@@ -8,7 +8,7 @@ permalink: /es/support/
 
 # Soporte
 
-¿Preguntas, errores o ideas? Escribe a **[ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com)** o usa Ajustes › Comentarios en la app. Solemos responder en pocos días hábiles.
+¿Preguntas, errores o ideas? Escribe a **[ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com)** o usa Ajustes › Enviar comentarios en la app. Solemos responder en pocos días hábiles.
 
 ## Preguntas frecuentes
 

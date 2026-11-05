@@ -8,7 +8,7 @@ permalink: /pt-br/support/
 
 # Suporte
 
-Dúvidas, erros ou ideias? Escreva para **[ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com)** ou use Ajustes › Feedback no app. Costumamos responder em poucos dias úteis.
+Dúvidas, erros ou ideias? Escreva para **[ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com)** ou use Ajustes › Enviar feedback no app. Costumamos responder em poucos dias úteis.
 
 ## Perguntas frequentes
 
