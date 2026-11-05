@@ -23,6 +23,8 @@ Diese Datenschutzerklärung erklärt, welche personenbezogenen Daten die iOS-App
 
 Verantwortlicher für die hier beschriebenen Daten ist **Ahmet Özgül**, ein unabhängiger Entwickler mit Sitz in der Republik Türkei.
 
+Anschrift: Hançerli Mahallesi, Atatürk Bulvarı No: 112/9, İlkadım/Samsun, Türkiye
+
 Kontakt für alle Datenschutzfragen: **[ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com)**
 
 ## 2. So funktioniert dein Konto

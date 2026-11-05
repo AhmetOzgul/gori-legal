@@ -23,6 +23,8 @@ Esta Política de Privacidade explica quais dados pessoais o app de iOS Gori ("G
 
 O controlador dos dados descritos aqui é **Ahmet Özgül**, desenvolvedor independente estabelecido na República da Turquia.
 
+Endereço: Hançerli Mahallesi, Atatürk Bulvarı No: 112/9, İlkadım/Samsun, Türkiye
+
 Contato para qualquer assunto de privacidade (inclusive como canal do encarregado): **[ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com)**
 
 ## 2. Como sua conta funciona

@@ -9,7 +9,7 @@ updated: 2026-11-05
 
 # Términos de uso
 
-Estos Términos de uso («Términos») se aplican al uso de la app de iOS Gori («Gori», «la app»). Gori la ofrece **Ahmet Özgül**, desarrollador independiente establecido en la República de Turquía («nosotros»). Contacto: [ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com).
+Estos Términos de uso («Términos») se aplican al uso de la app de iOS Gori («Gori», «la app»). Gori la ofrece **Ahmet Özgül**, desarrollador independiente establecido en la República de Turquía («nosotros»), Hançerli Mahallesi, Atatürk Bulvarı No: 112/9, İlkadım/Samsun, Türkiye. Contacto: [ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com).
 
 Al usar Gori aceptas estos Términos. Si no los aceptas, no uses la app.
 

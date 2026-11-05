@@ -23,6 +23,8 @@ Esta Política de privacidad explica qué datos personales procesa la app de iOS
 
 El responsable de los datos descritos aquí es **Ahmet Özgül**, desarrollador independiente establecido en la República de Turquía.
 
+Dirección: Hançerli Mahallesi, Atatürk Bulvarı No: 112/9, İlkadım/Samsun, Türkiye
+
 Contacto para cualquier asunto de privacidad: **[ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com)**
 
 ## 2. Cómo funciona tu cuenta

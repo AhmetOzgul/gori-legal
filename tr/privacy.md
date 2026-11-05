@@ -23,6 +23,8 @@ Bu metin, Gori iOS uygulamasının ("Gori", "uygulama") hangi kişisel verileri 
 
 Bu metinde anlatılan verilerin **veri sorumlusu**, Türkiye Cumhuriyeti'nde yerleşik bağımsız geliştirici **Ahmet Özgül**'dür.
 
+Adres: Hançerli Mahallesi, Atatürk Bulvarı No: 112/9, İlkadım/Samsun, Türkiye
+
 Gizlilikle ilgili tüm konular için iletişim: **[ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com)**
 
 ## 2. Hesabınız nasıl çalışır
@@ -133,7 +135,7 @@ Verilerinizin çoğunu uygulamada görebilir ve düzenleyebilirsiniz. **Profil �
 ### KVKK md. 11 kapsamındaki haklarınız
 Kişisel verilerinizin işlenip işlenmediğini öğrenme; işlenmişse buna ilişkin bilgi talep etme; işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme; yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme; eksik veya yanlış işlenmişse düzeltilmesini isteme; KVKK md. 7'de öngörülen şartlar çerçevesinde silinmesini veya yok edilmesini isteme; düzeltme, silme ve yok etme işlemlerinin verilerin aktarıldığı üçüncü kişilere bildirilmesini isteme; işlenen verilerin münhasıran otomatik sistemler vasıtasıyla analiz edilmesi suretiyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme; kanuna aykırı işleme sebebiyle zarara uğramanız halinde zararın giderilmesini talep etme.
 
-**Başvuru:** Haklarınızı kullanmak için, Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ uyarınca, **[ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com)** adresine e-posta ile başvurabilirsiniz. Tebliğ'de sayılan diğer yöntemlerden biriyle (ör. yazılı başvuru veya KEP) başvurmak isterseniz aynı adrese yazmanız halinde gerekli bilgileri size iletiriz. Anonim bir hesabı başka türlü tanımlayamayacağımız için lütfen uygulamada gösterilen **hesap kimliğinizi** (Ayarlar › Gizlilik) başvurunuza ekleyin. Başvurunuz en geç 30 gün içinde ücretsiz olarak sonuçlandırılır. Başvurunuzun reddedilmesi, verilen cevabı yetersiz bulmanız veya süresinde cevap verilmemesi halinde Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsiniz.
+**Başvuru:** Haklarınızı kullanmak için Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ uyarınca **Hançerli Mahallesi, Atatürk Bulvarı No: 112/9, İlkadım/Samsun, Türkiye** adresine yazılı olarak (ıslak imzalı dilekçeyle) ya da **[ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com)** adresine e-posta ile başvurabilirsiniz. Anonim bir hesabı başka türlü tanımlayamayacağımız için lütfen uygulamada gösterilen **hesap kimliğinizi** (Ayarlar › Gizlilik) başvurunuza ekleyin. Başvurunuz en geç 30 gün içinde ücretsiz olarak sonuçlandırılır. Başvurunuzun reddedilmesi, verilen cevabı yetersiz bulmanız veya süresinde cevap verilmemesi halinde Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsiniz.
 
 ### AEA, Birleşik Krallık ve İsviçre (GDPR / UK GDPR / FADP)
 Erişim (md. 15), düzeltme (md. 16), silme (md. 17), kısıtlama (md. 18), veri taşınabilirliği (md. 20) ve meşru menfaate dayanan işlemeye **itiraz** (md. 21) hakları. Ayrıca ikamet ettiğiniz veya çalıştığınız ülkedeki ya da ihlalin gerçekleştiği yerdeki veri koruma otoritesine şikâyette bulunabilirsiniz.

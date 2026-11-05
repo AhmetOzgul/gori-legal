@@ -23,6 +23,8 @@ This Privacy Policy explains what personal data the Gori iOS app ("Gori", "the a
 
 **Ahmet Özgül**, an individual developer established in the Republic of Türkiye, is the data controller for the data described here.
 
+Address: Hançerli Mahallesi, Atatürk Bulvarı No: 112/9, İlkadım/Samsun, Türkiye
+
 Contact for all privacy matters: **[ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com)**
 
 ## 2. How your account works
@@ -133,7 +135,7 @@ Access, correction, deletion, and withdrawal of consent at any time.
 The right of access (Art. 15), rectification (Art. 16), erasure (Art. 17), restriction (Art. 18), data portability (Art. 20), and the right to **object** to processing based on legitimate interests (Art. 21). You can also lodge a complaint with the data protection authority in your country of residence or work, or where an infringement took place.
 
 ### Türkiye (KVKK Article 11)
-You have the right to learn whether your personal data is processed; to request information about it; to learn the purpose of processing and whether data is used for that purpose; to know the third parties in Türkiye or abroad to whom it is transferred; to request correction of incomplete or inaccurate data; to request deletion or destruction under Article 7; to request that correction or deletion be notified to the third parties who received the data; to object to a result against you that arises solely from automated analysis; and to claim compensation for damage caused by unlawful processing. You can send applications under the Communiqué on the Procedures and Principles of Application to the Data Controller by e-mail to the address above. We reply within 30 days at the latest. If your application is rejected, our reply is insufficient, or we do not reply in time, you can complain to the Personal Data Protection Board (KVKK Kurulu).
+You have the right to learn whether your personal data is processed; to request information about it; to learn the purpose of processing and whether data is used for that purpose; to know the third parties in Türkiye or abroad to whom it is transferred; to request correction of incomplete or inaccurate data; to request deletion or destruction under Article 7; to request that correction or deletion be notified to the third parties who received the data; to object to a result against you that arises solely from automated analysis; and to claim compensation for damage caused by unlawful processing. You can send applications under the Communiqué on the Procedures and Principles of Application to the Data Controller in writing to Hançerli Mahallesi, Atatürk Bulvarı No: 112/9, İlkadım/Samsun, Türkiye, or by e-mail to the address above. We reply within 30 days at the latest. If your application is rejected, our reply is insufficient, or we do not reply in time, you can complain to the Personal Data Protection Board (KVKK Kurulu).
 
 ### Brazil (LGPD Article 18)
 Confirmation that processing exists, access, correction, anonymisation, blocking or deletion of unnecessary or excessive data, portability, deletion of data processed with consent, information about sharing, information about the possibility of refusing consent and its consequences, and withdrawal of consent. You can also complain to the National Data Protection Authority (ANPD).

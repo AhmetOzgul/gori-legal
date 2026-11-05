@@ -9,7 +9,7 @@ updated: 2026-11-05
 
 # Kullanım Koşulları
 
-Bu Kullanım Koşulları ("Koşullar"), Gori iOS uygulamasını ("Gori", "uygulama") kullanımınız için geçerlidir. Gori, Türkiye Cumhuriyeti'nde yerleşik bağımsız geliştirici **Ahmet Özgül** ("biz") tarafından sunulur. İletişim: [ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com).
+Bu Kullanım Koşulları ("Koşullar"), Gori iOS uygulamasını ("Gori", "uygulama") kullanımınız için geçerlidir. Gori, Türkiye Cumhuriyeti'nde yerleşik bağımsız geliştirici **Ahmet Özgül** ("biz") tarafından sunulur. Adres: Hançerli Mahallesi, Atatürk Bulvarı No: 112/9, İlkadım/Samsun, Türkiye. İletişim: [ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com).
 
 Gori'yi kullanarak bu Koşulları kabul etmiş olursunuz. Kabul etmiyorsanız lütfen uygulamayı kullanmayın.
 
