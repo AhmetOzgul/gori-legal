@@ -51,7 +51,7 @@ Wie KI-Daten verarbeitet werden, steht in der [Datenschutzerklärung]({{ '/de/pr
 ## 6. Premium-Abonnement
 
 - Einige Funktionen erfordern ein kostenpflichtiges **Gori Premium**-Abo. Preise, Laufzeiten und Leistungen werden vor dem Kauf in der App angezeigt.
-- Käufe erfolgen über den App Store von Apple und werden deiner Apple-ID belastet. **Verkäufer ist Apple.** Für Zahlung, Abrechnung und Erstattungen gelten Apples Bedingungen.
+- Käufe erfolgen über den App Store von Apple und werden deinem Apple Account belastet. **Verkäufer ist Apple.** Für Zahlung, Abrechnung und Erstattungen gelten Apples Bedingungen.
 - **Abos verlängern sich automatisch** zum Ende jeder Laufzeit zum dann gültigen Preis, sofern du nicht mindestens 24 Stunden vor Ablauf kündigst. Die Belastung erfolgt innerhalb von 24 Stunden vor der Verlängerung.
 - Verwalten oder kündigen kannst du jederzeit unter **iOS-Einstellungen › dein Name › Abonnements**. Die Kündigung wirkt zum Ende der laufenden Periode. Das Löschen der App oder deines Gori-Kontos kündigt das Abo nicht.
 - Wird eine kostenlose Testphase angeboten, verfällt ihr ungenutzter Teil beim Kauf eines Abos. Kündigst du nicht vor ihrem Ende, beginnt das kostenpflichtige Abo.

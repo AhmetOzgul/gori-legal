@@ -25,7 +25,7 @@ Go to iOS Settings › your name › Subscriptions › Gori. Deleting the app or
 Purchases are handled by Apple. Request a refund at [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
 **I bought premium, but it isn't active.**
-Open the subscription screen and tap "Restore purchases". It needs the same Apple ID you bought with.
+Open the subscription screen and tap "Restore purchases". It needs the same Apple Account you bought with.
 
 **How do I delete my data?**
 Profile › Delete account. This permanently deletes your account and all of its data from our servers and your device.

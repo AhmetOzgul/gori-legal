@@ -51,7 +51,7 @@ O tratamento dos dados de IA é explicado na [Política de Privacidade]({{ '/pt-
 ## 6. Assinatura Premium
 
 - Alguns recursos exigem uma assinatura paga do **Gori Premium**. Preços, períodos e recursos são exibidos no app antes da compra.
-- As compras são feitas pela App Store da Apple e cobradas no seu Apple ID. **A vendedora é a Apple.** Pagamento, cobrança e reembolsos seguem os termos da Apple.
+- As compras são feitas pela App Store da Apple e cobradas na sua Conta Apple. **A vendedora é a Apple.** Pagamento, cobrança e reembolsos seguem os termos da Apple.
 - **As assinaturas são renovadas automaticamente** ao fim de cada período pelo preço vigente, a menos que você cancele com pelo menos 24 horas de antecedência. A cobrança ocorre nas 24 horas anteriores à renovação.
 - Você pode gerenciar ou cancelar a assinatura a qualquer momento em **Ajustes do iOS › seu nome › Assinaturas**. O cancelamento vale ao fim do período atual. Apagar o app ou sua conta do Gori não cancela a assinatura.
 - Se houver teste gratuito, a parte não usada é perdida ao comprar uma assinatura. Se você não cancelar antes do fim do teste, a assinatura paga começa.

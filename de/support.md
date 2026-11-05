@@ -25,7 +25,7 @@ iOS-Einstellungen › dein Name › Abonnements › Gori. Das Löschen der App o
 Käufe wickelt Apple ab. Erstattungen beantragst du unter [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
 **Ich habe Premium gekauft, es ist aber nicht aktiv.**
-Öffne den Abo-Bildschirm und tippe auf „Käufe wiederherstellen“. Du musst mit derselben Apple-ID angemeldet sein, mit der du gekauft hast.
+Öffne den Abo-Bildschirm und tippe auf „Käufe wiederherstellen“. Du musst mit demselben Apple Account angemeldet sein, mit der du gekauft hast.
 
 **Wie lösche ich meine Daten?**
 Profil › Konto löschen. Dein Konto und alle Daten werden dauerhaft von unseren Servern und deinem Gerät gelöscht.

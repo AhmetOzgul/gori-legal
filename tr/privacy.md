@@ -9,7 +9,7 @@ updated: 2026-11-05
 
 # Gizlilik Politikası ve Aydınlatma Metni
 
-Bu metin, Gori iOS uygulamasının ("Gori", "uygulama") hangi kişisel verileri hangi amaçla ve hangi hukuki sebeple işlediğini, bu verilerin kimlere aktarıldığını ve haklarınızı açıklar. 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. maddesi kapsamındaki **aydınlatma metni** ve AB Genel Veri Koruma Tüzüğü'nün ("GDPR") 13. ve 14. maddelerinin gerektirdiği bilgilendirme de bu metindir.
+Bu metin, Gori iOS uygulamasının ("Gori", "uygulama") hangi kişisel verileri hangi amaçla ve hangi hukuki sebeple işlediğini, bu verilerin kimlere aktarıldığını ve haklarınızı açıklar. Bu metin aynı zamanda 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. maddesi kapsamındaki **aydınlatma metnidir** ve AB Genel Veri Koruma Tüzüğü'nün ("GDPR") 13. ve 14. maddelerinin gerektirdiği bilgileri içerir.
 
 > **Kısaca**
 > - Gori'de üyelik yoktur. Uygulamayı anonim bir hesapla kullanırsınız. Adınızı, e-posta adresinizi veya telefon numaranızı istemeyiz.
@@ -37,8 +37,8 @@ Uygulamayı aynı cihazda silip yeniden yüklerseniz, uygulama bu tanımlayıcı
 |---|---|---|
 | Hesap ve cihaz tanımlayıcıları | anonim kullanıcı kimliği, uygulamanın ürettiği cihaz tanımlayıcısı, bildirim abonelik kimliği | uygulama ve hizmet sağlayıcılarımız tarafından üretilir |
 | Profil | cinsiyet, doğum tarihi (yaşınız kullanılır), antrenman hedefi, deneyim seviyesi, birim tercihi, dil, tema | siz |
-| **Sağlık ve fitness verileri** (özel nitelikli kişisel veri) | vücut ağırlığı, vücut ölçüleri (örneğin bel, yağ oranı, yağsız kütle), antrenmanlar, egzersizler, setler, tekrarlar, ağırlıklar, dinlenme ve süre, antrenman programları, notlar, günlük adım sayıları, yapay zekâya belirttiğiniz sakatlık veya kısıtlar | siz. Adım sayıları iPhone'unuzun hareket sensöründen alınır. |
-| Yapay zekâ koç içeriği | koça gönderdiğiniz mesajlar, eklediğiniz özetler (antrenman özeti, vücut ölçüleri, program, güç gelişimi, haftalık özet) ve cevaplar | siz ve yapay zekâ |
+| **Sağlık ve fitness verileri** (özel nitelikli kişisel veri) | vücut ağırlığı, vücut ölçüleri (örneğin bel, yağ oranı, yağsız kütle), antrenmanlar, egzersizler, setler, tekrarlar, ağırlıklar, dinlenme ve süre, antrenman programları, notlar, günlük adım sayıları, yapay zekâya belirttiğiniz sakatlıklar veya kısıtlamalar | siz. Adım sayıları iPhone'unuzun hareket sensöründen alınır. |
+| Yapay zekâ koçu içeriği | koça gönderdiğiniz mesajlar, eklediğiniz özetler (antrenman özeti, vücut ölçüleri, program, güç gelişimi, haftalık özet) ve cevaplar | siz ve yapay zekâ |
 | Haftalık özetler | antrenman, kilo ve adım verilerinizden hesaplanan haftalık istatistikler ve yapay zekânın yazdığı yorum | sunucumuz hesaplar |
 | Bildirim verileri | bildirim izni, hatırlatma saati, saat dilimi, dil, uygulama sürümü | cihazınız ve ayarlarınız |
 | Satın alma verileri | abonelik durumu, ürün, satın alma ve yenileme tarihleri, mağaza işlem kimlikleri. Kart veya ödeme bilgileriniz bize hiç ulaşmaz. | RevenueCat aracılığıyla Apple |
@@ -55,7 +55,7 @@ Uygulamayı aynı cihazda silip yeniden yüklerseniz, uygulama bu tanımlayıcı
 |---|---|---|---|
 | Uygulamanın sunulması: antrenman kaydı, gelişim takibi, eşitleme, programlar, raporlar, widget'lar | hesap, profil, sağlık ve fitness verileri | sağlık verileri için **açık rıza** (md. 6). Diğerleri için bir sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması (md. 5/2-c). | sağlık verileri için **açık rıza** (md. 9/2-a). Diğerleri için sözleşmenin ifası (md. 6/1-b). |
 | Yapay zekâ özellikleri: koç sohbeti, yapay zekâ programı, kilo yorumu, haftalık özet | bölüm 5'te sayılan veriler | açık rıza (md. 6), sözleşme (md. 5/2-c) | açık rıza (md. 9/2-a), sözleşme (md. 6/1-b) |
-| Antrenman hatırlatmaları ve haftalık özet bildirimleri | bildirim verileri, hesap kimliği | sözleşme (md. 5/2-c). Bildirimler yalnızca iOS'ta izin verdikten sonra gönderilir. | sözleşme (md. 6/1-b) |
+| Antrenman hatırlatmaları ve haftalık özet bildirimleri | bildirim verileri, hesap kimliği | sözleşme (md. 5/2-c). Bildirimler yalnızca iOS'ta bildirimlere izin verdikten sonra gönderilir. | sözleşme (md. 6/1-b) |
 | Abonelik: premium durumunun kontrolü ve geri yüklenmesi | satın alma verileri, hesap kimliği | sözleşme (md. 5/2-c), hukuki yükümlülük (md. 5/2-ç) | sözleşme (md. 6/1-b), hukuki yükümlülük (md. 6/1-c) |
 | Kötüye kullanımın önlenmesi: yapay zekâya gönderilen serbest metnin denetlenmesi, kullanım limitleri, ücretsiz denemenin tekrar tekrar kullanılmasının önlenmesi | yapay zekâ girdileri, hesap kimliği, cihaz tanımlayıcısının tek yönlü özeti (hash), kullanılan ücretsiz mesaj sayısı | temel hak ve özgürlüklerinize zarar vermemek kaydıyla veri sorumlusunun meşru menfaati (md. 5/2-f) | meşru menfaat (md. 6/1-f) |
 | Hataları düzeltmek ve uygulamayı geliştirmek için çökme raporları ve kullanım analitiği | tanılama, kullanım analitiği | **açık rıza** (md. 5/1) | **rıza** (md. 6/1-a) |
@@ -63,7 +63,7 @@ Uygulamayı aynı cihazda silip yeniden yüklerseniz, uygulama bu tanımlayıcı
 
 **Kişisel veri toplama yöntemi.** Veriler, uygulamaya girdiğiniz bilgiler, cihaz sensörleri ve uygulamanın çalışması sırasında elektronik ortamda otomatik yollarla toplanır.
 
-**Açık rızanız.** Uygulama, herhangi bir sağlık verisi kaydetmeden önce sağlık verilerinizin işlenmesi ve yurt dışına aktarılması (bölüm 7) için açık rızanızı ister. Analitik ve çökme raporlarına izin verip vermediğinizi ise ayrıca sorar. Analitik iznini istediğiniz zaman Ayarlar › Gizlilik'ten geri alabilirsiniz. Sağlık verileri Gori'nin temel işlevi olduğundan bu rızayı hesabınızı silerek (Profil › Hesabı sil) geri alırsınız. Geri alma, öncesinde yapılan işlemleri etkilemez.
+**Açık rızanız.** Uygulama, herhangi bir sağlık verisi kaydetmeden önce sağlık verilerinizin işlenmesi ve yurt dışına aktarılması (bölüm 7) için açık rızanızı ister. Analitik ve çökme raporlarına izin verip vermediğinizi ise ayrıca sorar. Analitik iznini istediğiniz zaman Ayarlar › Gizlilik'ten geri alabilirsiniz. Sağlık verileri Gori'nin temel işlevi olduğundan bu rızayı hesabınızı silerek (Profil › Hesabı sil) geri alırsınız. Rızanın geri alınması, o tarihe kadar yapılan işlemlerin hukuka uygunluğunu etkilemez.
 
 **Rıza verilmezse.** Gori sağlık ve fitness verileri olmadan çalışamaz, bu yüzden bu rıza olmadan uygulama kullanılamaz. Analitiği reddetmenin uygulamanın işlevlerine hiçbir etkisi yoktur.
 
@@ -71,17 +71,17 @@ Uygulamayı aynı cihazda silip yeniden yüklerseniz, uygulama bu tanımlayıcı
 
 ## 5. Yapay zekâ özellikleri
 
-Gori'nin yapay zekâ özellikleri OpenAI modelleriyle çalışır. Uygulama OpenAI ile doğrudan konuşmaz. İstekler sunucumuzdan geçer. Sunucu limitleri kontrol eder, serbest metni denetler ve yalnızca ilgili özelliğin ihtiyaç duyduğu verileri iletir:
+Gori'nin yapay zekâ özellikleri OpenAI modelleriyle çalışır. Uygulama OpenAI ile doğrudan iletişim kurmaz. İstekler sunucumuzdan geçer. Sunucu limitleri kontrol eder, serbest metni denetler ve yalnızca ilgili özelliğin ihtiyaç duyduğu verileri iletir:
 
-- **Koç sohbeti:** mesajlarınız ve ekleriniz, son konuşma (en fazla 20 mesaj) ve premium kullanıcılar için kısa bir bağlam: hedef, deneyim, yaş, son antrenmandan ve son tartılmadan bu yana geçen gün sayısı, aktif programınız.
+- **Koç sohbeti:** mesajlarınız ve ekleriniz, son konuşma (en fazla 20 mesaj) ve premium kullanıcılar için kısa bir bağlam: hedef, deneyim, yaş, son antrenmandan ve son tartımdan bu yana geçen gün sayısı, aktif programınız.
 - **Yapay zekâ programı:** hedef, deneyim, haftalık gün sayısı, mevcut ekipman, yazdığınız sakatlık ve notlar.
 - **Kilo yorumu:** güncel ve önceki kilonuz, kayıtlıysa yağ oranı ve yağsız kütle.
 - **Haftalık özet:** sunucumuzun antrenman, kilo ve adım verilerinizden hesapladığı haftalık istatistikler. Haftada bir otomatik çalışır, Ayarlar'dan kapatılabilir.
 - **Denetim:** yapay zekâya gönderdiğiniz serbest metin, zararlı içeriği engellemek için önce OpenAI'ın içerik denetim hizmetinden geçer.
 
-OpenAI bu verileri hizmet sağlayıcımız (veri işleyen) olarak işler. Bu metnin yazıldığı tarihte yürürlükte olan OpenAI API koşullarına göre API üzerinden gönderilen veriler **OpenAI modellerinin eğitiminde kullanılmaz**. OpenAI, mevzuat aksini gerektirmedikçe bu verileri kötüye kullanımı tespit etmek için en fazla 30 gün saklayıp siler. OpenAI'a hesap kimliğiniz, cihaz tanımlayıcınız, adınız veya iletişim bilgileriniz gönderilmez.
+OpenAI bu verileri hizmet sağlayıcımız (veri işleyen) olarak işler. Bu metnin yazıldığı tarihte yürürlükte olan OpenAI API koşullarına göre API üzerinden gönderilen veriler **OpenAI modellerinin eğitiminde kullanılmaz**. OpenAI, mevzuat aksini gerektirmedikçe bu verileri kötüye kullanımı tespit etmek için en fazla 30 gün saklar, ardından siler. OpenAI'a hesap kimliğiniz, cihaz tanımlayıcınız, adınız veya iletişim bilgileriniz gönderilmez.
 
-Yapay zekâ cevapları hatalı olabilir ve **tıbbi tavsiye değildir** (bkz. [Kullanım Koşulları]({{ '/tr/terms/' | relative_url }})). Lütfen sohbette sizi veya başkalarını tanımlayan bilgiler paylaşmayın.
+Yapay zekâ cevapları hatalı olabilir ve **tıbbi tavsiye değildir** (bkz. [Kullanım Koşulları]({{ '/tr/terms/' | relative_url }})). Lütfen sohbette kimliğinizi veya başkalarının kimliğini ortaya çıkaran bilgiler paylaşmayın.
 
 ## 6. Kişisel verilerin aktarıldığı taraflar
 
@@ -109,7 +109,7 @@ Yukarıdaki sağlayıcıların bir kısmı Türkiye ve Avrupa Ekonomik Alanı (A
 ## 8. Saklama süreleri
 
 - **Hesap, profil, sağlık ve fitness verileri:** hesabınız var olduğu sürece. Uygulamadan hesabınızı sildiğinizde veritabanımızdan hemen silinir.
-- **Teknik silme kayıtları** (diğer cihazlarınız ve yedekler tutarlı kalsın diye hangi kayıtların silindiği): 30 gün sonra silinir.
+- **Teknik silme kayıtları** (eşitlemenin tutarlı kalması için hangi kayıtların silindiğini gösteren kayıtlar): 30 gün sonra silinir.
 - **Altyapı sağlayıcımızın tuttuğu yedekler:** sağlayıcının yedekleme döngüsü içinde, en geç 30 gün içinde üzerine yazılır.
 - **Haftalık özetler:** 12 hafta sonra otomatik silinir.
 - **Ücretsiz deneme sayacı:** hesap silindikten sonra yeniden yüklemenin ücretsiz denemeyi sıfırlamaması için yalnızca cihaz tanımlayıcısının tek yönlü özetini (hash) ve kullanılmış ücretsiz yapay zekâ mesajı sayısını saklarız. Bu kayıt sağlık verisi içermez ve silinen verilerinize ulaşmak için kullanılamaz.
@@ -118,13 +118,13 @@ Yukarıdaki sağlayıcıların bir kısmı Türkiye ve Avrupa Ekonomik Alanı (A
 - **Çökme raporları:** 90 gün. **Kullanım analitiği:** en fazla 14 ay, ardından Google tarafından otomatik silinir.
 - **OpenAI ile paylaşılan veriler:** bkz. bölüm 5 (en fazla 30 gün).
 - **Cihazınızdaki veriler:** hesabınızı veya uygulamayı silene kadar.
-- **Başvurularınız ve yanıtlarımız:** başvuruyu yanıtladığımızı ispatlamak ve yasal zamanaşımı süreleri boyunca gerektiği kadar.
+- **Başvurularınız ve yanıtlarımız:** başvuruyu yanıtladığımızı ispatlamak için gereken süre boyunca, en fazla yasal zamanaşımı süreleri kadar.
 
 Saklama süresi dolan veriler silinir, yok edilir veya anonim hale getirilir.
 
 ## 9. Güvenlik
 
-Bağlantılar şifrelidir (TLS). Veritabanına erişim satır düzeyinde güvenlikle kısıtlanır, böylece her hesap yalnızca kendi kayıtlarına ulaşabilir. Sunucu anahtarları uygulamada tutulmaz, sağlayıcılarımız verileri depolarken şifreler. Kayıtlarda (log) sağlık verisi, mesaj içeriği veya erişim anahtarı bulunmaz. Hiçbir sistem kusursuz değildir, ancak verilerinizi korumak için makul teknik ve idari tedbirleri alırız.
+Bağlantılar şifrelidir (TLS). Veritabanına erişim satır düzeyinde güvenlikle kısıtlanır, böylece her hesap yalnızca kendi kayıtlarına ulaşabilir. Sunucu anahtarları uygulamada tutulmaz. Sağlayıcılarımız verileri depolarken şifreler. Kayıtlarda (log) sağlık verisi, mesaj içeriği veya erişim anahtarı bulunmaz. Hiçbir sistem kusursuz değildir, ancak verilerinizi korumak için makul teknik ve idari tedbirleri alırız.
 
 ## 10. Haklarınız
 
@@ -133,7 +133,7 @@ Verilerinizin çoğunu uygulamada görebilir ve düzenleyebilirsiniz. **Profil �
 ### KVKK md. 11 kapsamındaki haklarınız
 Kişisel verilerinizin işlenip işlenmediğini öğrenme; işlenmişse buna ilişkin bilgi talep etme; işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme; yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme; eksik veya yanlış işlenmişse düzeltilmesini isteme; KVKK md. 7'de öngörülen şartlar çerçevesinde silinmesini veya yok edilmesini isteme; düzeltme, silme ve yok etme işlemlerinin verilerin aktarıldığı üçüncü kişilere bildirilmesini isteme; işlenen verilerin münhasıran otomatik sistemler vasıtasıyla analiz edilmesi suretiyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme; kanuna aykırı işleme sebebiyle zarara uğramanız halinde zararın giderilmesini talep etme.
 
-**Başvuru:** Haklarınızı kullanmak için, Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ uyarınca, **[ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com)** adresine e-posta ile yazılı olarak başvurabilirsiniz. Anonim bir hesabı başka türlü tanımlayamayacağımız için lütfen uygulamada gösterilen **hesap kimliğinizi** (Ayarlar › Gizlilik) başvurunuza ekleyin. Başvurunuz en geç 30 gün içinde ücretsiz olarak sonuçlandırılır. Başvurunuzun reddedilmesi, verilen cevabı yetersiz bulmanız veya süresinde cevap verilmemesi halinde Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsiniz.
+**Başvuru:** Haklarınızı kullanmak için, Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ uyarınca, **[ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com)** adresine e-posta ile başvurabilirsiniz. Tebliğ'de sayılan diğer yöntemlerden biriyle (ör. yazılı başvuru veya KEP) başvurmak isterseniz aynı adrese yazmanız halinde gerekli bilgileri size iletiriz. Anonim bir hesabı başka türlü tanımlayamayacağımız için lütfen uygulamada gösterilen **hesap kimliğinizi** (Ayarlar › Gizlilik) başvurunuza ekleyin. Başvurunuz en geç 30 gün içinde ücretsiz olarak sonuçlandırılır. Başvurunuzun reddedilmesi, verilen cevabı yetersiz bulmanız veya süresinde cevap verilmemesi halinde Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsiniz.
 
 ### AEA, Birleşik Krallık ve İsviçre (GDPR / UK GDPR / FADP)
 Erişim (md. 15), düzeltme (md. 16), silme (md. 17), kısıtlama (md. 18), veri taşınabilirliği (md. 20) ve meşru menfaate dayanan işlemeye **itiraz** (md. 21) hakları. Ayrıca ikamet ettiğiniz veya çalıştığınız ülkedeki ya da ihlalin gerçekleştiği yerdeki veri koruma otoritesine şikâyette bulunabilirsiniz.

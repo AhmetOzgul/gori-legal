@@ -51,7 +51,7 @@ El tratamiento de los datos de IA se explica en la [Política de privacidad]({{ 
 ## 6. Suscripción Premium
 
 - Algunas funciones requieren una suscripción de pago a **Gori Premium**. Los precios, periodos y funciones se muestran en la app antes de comprar.
-- Las compras se hacen a través del App Store de Apple y se cargan a tu Apple ID. **El vendedor es Apple.** Al pago, la facturación y los reembolsos se aplican los términos de Apple.
+- Las compras se hacen a través del App Store de Apple y se cargan a tu cuenta de Apple. **El vendedor es Apple.** Al pago, la facturación y los reembolsos se aplican los términos de Apple.
 - **Las suscripciones se renuevan automáticamente** al final de cada periodo al precio vigente, salvo que canceles al menos 24 horas antes de que termine. El cargo se hace en las 24 horas previas a la renovación.
 - Puedes gestionar o cancelar la suscripción en cualquier momento en **Ajustes de iOS › tu nombre › Suscripciones**. La cancelación surte efecto al final del periodo en curso. Eliminar la app o tu cuenta de Gori no cancela la suscripción.
 - Si se ofrece una prueba gratuita, la parte no usada se pierde al comprar una suscripción. Si no cancelas antes de que termine, comienza la suscripción de pago.

@@ -25,7 +25,7 @@ Ajustes de iOS › tu nombre › Suscripciones › Gori. Eliminar la app o la cu
 Apple gestiona las compras. Solicítalo en [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
 **Compré Premium pero no está activo.**
-Abre la pantalla de suscripción y toca «Restaurar compras». Debes usar el mismo Apple ID con el que compraste.
+Abre la pantalla de suscripción y toca «Restaurar compras». Debes usar la misma cuenta de Apple con la que compraste.
 
 **¿Cómo elimino mis datos?**
 Perfil › Eliminar cuenta. Tu cuenta y todos sus datos se eliminan de forma permanente de nuestros servidores y de tu dispositivo.

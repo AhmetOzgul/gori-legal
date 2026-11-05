@@ -107,7 +107,7 @@ Some of the providers above are located, or process data, outside Türkiye and o
 ## 8. How long we keep data
 
 - **Account, profile, health and fitness data:** as long as your account exists. When you delete your account in the app, it is deleted from our database immediately.
-- **Technical deletion records** (which rows were deleted, so your other devices and backups stay consistent): deleted after 30 days.
+- **Technical deletion records** (which rows were deleted, so sync stays consistent): deleted after 30 days.
 - **Backups** kept by our infrastructure provider: overwritten within the provider's backup cycle, at most 30 days.
 - **Weekly reviews:** deleted automatically after 12 weeks.
 - **Free trial counter:** after account deletion we keep only a one-way hash of the device identifier and the number of free AI messages already used, so that reinstalling does not reset the free trial. It contains no health data and cannot be used to find your deleted data.

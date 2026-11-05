@@ -25,7 +25,7 @@ iOS Ayarlar › adınız › Abonelikler › Gori. Uygulamayı veya hesabınız�
 Satın almaları Apple yönetir. İadeyi [reportaproblem.apple.com](https://reportaproblem.apple.com) adresinden talep edebilirsiniz.
 
 **Premium aldım ama aktif değil.**
-Abonelik ekranını açıp "Satın alımları geri yükle"ye dokunun. Satın aldığınız Apple Kimliği ile giriş yapmış olmalısınız.
+Abonelik ekranını açıp "Satın alımları geri yükle"ye dokunun. Satın alırken kullandığınız Apple Hesabı ile giriş yapmış olmalısınız.
 
 **Verilerimi nasıl silerim?**
 Profil › Hesabı sil. Hesabınız ve tüm verileriniz sunucularımızdan ve cihazınızdan kalıcı olarak silinir.

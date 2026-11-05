@@ -25,7 +25,7 @@ Ajustes do iOS › seu nome › Assinaturas › Gori. Apagar o app ou a conta n�
 As compras são feitas pela Apple. Solicite em [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
 **Comprei o Premium, mas ele não está ativo.**
-Abra a tela de assinatura e toque em "Restaurar compras". Use o mesmo Apple ID da compra.
+Abra a tela de assinatura e toque em "Restaurar compras". Use a mesma Conta Apple da compra.
 
 **Como excluo meus dados?**
 Perfil › Excluir conta. Sua conta e todos os dados são excluídos permanentemente dos nossos servidores e do seu dispositivo.

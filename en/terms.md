@@ -51,8 +51,8 @@ How AI data is processed is explained in the [Privacy Policy]({{ '/en/privacy/' 
 ## 6. Premium subscriptions
 
 - Some features need a paid **Gori Premium** subscription. Prices, periods and included features are shown in the app before you buy.
-- Purchases are made through Apple's App Store and charged to your Apple ID. **Apple is the seller.** Apple's terms apply to payment, billing and refunds.
-- **Subscriptions renew automatically** at the end of each period at the then-current price unless you cancel at least 24 hours before the period ends. Your Apple ID is charged within the 24 hours before renewal.
+- Purchases are made through Apple's App Store and charged to your Apple Account. **Apple is the seller.** Apple's terms apply to payment, billing and refunds.
+- **Subscriptions renew automatically** at the end of each period at the then-current price unless you cancel at least 24 hours before the period ends. Your Apple Account is charged within the 24 hours before renewal.
 - You can manage or cancel your subscription at any time in **iOS Settings › your name › Subscriptions**. Cancellation takes effect at the end of the current period. Deleting the app or your Gori account does not cancel the subscription.
 - If a free trial is offered, any unused part of it ends when you buy a subscription. If you do not cancel before the trial ends, the subscription starts and you are charged.
 - **Refunds** are handled by Apple under its policies ([reportaproblem.apple.com](https://reportaproblem.apple.com)). Any statutory withdrawal and consumer rights you have against Apple as the seller are not affected.
