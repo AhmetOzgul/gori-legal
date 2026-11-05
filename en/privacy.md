@@ -101,7 +101,7 @@ Apple processes purchase and payment data as an independent controller under its
 Some of the providers above are located, or process data, outside Türkiye and outside the European Economic Area (EEA), mainly in the USA.
 
 - **For users in the EEA, the UK and Switzerland:** transfers rely on the European Commission's adequacy decision for the EU-U.S. Data Privacy Framework where the provider is certified under it, or on the Standard Contractual Clauses (Art. 46 GDPR) in the provider's data processing terms.
-- **For users in Türkiye:** personal data is transferred abroad under Article 9 KVKK on the basis of appropriate safeguards, in particular standard contracts announced by the Personal Data Protection Board. Health data is transferred only within these safeguards and with your explicit consent.
+- **For users in Türkiye:** personal data is transferred abroad under Article 9 KVKK, relying on the data protection commitments in the providers' data processing terms and on the explicit consent you give in the app before any health data is stored.
 - **For users in Brazil:** transfers rely on the mechanisms allowed by Article 33 of the LGPD, including standard contractual clauses and your consent.
 
 ## 8. How long we keep data

@@ -101,7 +101,7 @@ Apple verarbeitet Kauf- und Zahlungsdaten als eigenständiger Verantwortlicher n
 Einige Anbieter sitzen außerhalb der Türkei und des Europäischen Wirtschaftsraums (EWR), vor allem in den USA, oder verarbeiten Daten dort.
 
 - **Nutzer im EWR, im Vereinigten Königreich und in der Schweiz:** Übermittlungen stützen sich auf den Angemessenheitsbeschluss der EU-Kommission zum EU-U.S. Data Privacy Framework, sofern der Anbieter zertifiziert ist, sonst auf die Standardvertragsklauseln (Art. 46 DSGVO) in den Verarbeitungsbedingungen des Anbieters.
-- **Nutzer in der Türkei:** Übermittlungen erfolgen nach Art. 9 KVKK auf Grundlage geeigneter Garantien, insbesondere der von der Datenschutzbehörde bekannt gemachten Standardverträge. Gesundheitsdaten werden nur im Rahmen dieser Garantien und mit deiner ausdrücklichen Einwilligung übermittelt.
+- **Nutzer in der Türkei:** Übermittlungen erfolgen nach Art. 9 KVKK und stützen sich auf die Datenschutzzusagen in den Verarbeitungsbedingungen der Anbieter und auf die ausdrückliche Einwilligung, die du in der App gibst, bevor Gesundheitsdaten gespeichert werden.
 - **Nutzer in Brasilien:** Übermittlungen stützen sich auf die nach Art. 33 LGPD zulässigen Mechanismen, einschließlich Standardvertragsklauseln und deiner Einwilligung.
 
 ## 8. Speicherdauer

@@ -102,7 +102,7 @@ Apple, satın alma ve ödeme verilerini kendi gizlilik politikası kapsamında b
 
 Yukarıdaki sağlayıcıların bir kısmı Türkiye ve Avrupa Ekonomik Alanı (AEA) dışında, ağırlıklı olarak ABD'de bulunur veya verileri orada işler.
 
-- **Türkiye'deki kullanıcılar için:** kişisel veriler, KVKK md. 9 uyarınca uygun güvencelere, özellikle Kişisel Verileri Koruma Kurulu'nca ilan edilen **standart sözleşmelere** dayanılarak yurt dışına aktarılır. Sağlık verileri yalnızca bu güvenceler çerçevesinde ve açık rızanızla aktarılır.
+- **Türkiye'deki kullanıcılar için:** kişisel veriler KVKK md. 9 kapsamında yurt dışına aktarılır. Aktarım, sağlayıcıların veri işleme koşullarındaki veri koruma taahhütlerine ve herhangi bir sağlık verisi kaydedilmeden önce uygulamada verdiğiniz **açık rızaya** dayanır.
 - **AEA, Birleşik Krallık ve İsviçre'deki kullanıcılar için:** aktarımlar, sağlayıcı sertifikalıysa Avrupa Komisyonu'nun AB-ABD Veri Gizliliği Çerçevesi (Data Privacy Framework) yeterlilik kararına, değilse sağlayıcının veri işleme koşullarındaki Standart Sözleşme Maddelerine (GDPR md. 46) dayanır.
 - **Brezilya'daki kullanıcılar için:** aktarımlar, standart sözleşme maddeleri ve rızanız dahil LGPD md. 33'ün izin verdiği mekanizmalara dayanır.
 

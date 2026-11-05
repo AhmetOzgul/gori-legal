@@ -101,7 +101,7 @@ Apple procesa los datos de compra y pago como responsable independiente según s
 Algunos proveedores están ubicados fuera de Turquía y del Espacio Económico Europeo (EEE), principalmente en EE. UU., o procesan datos allí.
 
 - **Usuarios del EEE, Reino Unido y Suiza:** las transferencias se basan en la decisión de adecuación de la Comisión Europea para el Marco de Privacidad de Datos UE-EE. UU. cuando el proveedor está certificado, o en las Cláusulas Contractuales Tipo (art. 46 RGPD) de sus condiciones de tratamiento.
-- **Usuarios en Turquía:** las transferencias se realizan conforme al art. 9 de la KVKK sobre la base de garantías adecuadas, en particular los contratos tipo publicados por la autoridad turca de protección de datos. Los datos de salud solo se transfieren dentro de estas garantías y con tu consentimiento explícito.
+- **Usuarios en Turquía:** las transferencias se realizan conforme al art. 9 de la KVKK y se basan en los compromisos de protección de datos de las condiciones de tratamiento de los proveedores y en el consentimiento explícito que das en la app antes de guardar cualquier dato de salud.
 - **Usuarios en Brasil:** las transferencias se basan en los mecanismos permitidos por el art. 33 de la LGPD, incluidas las cláusulas contractuales tipo y tu consentimiento.
 - **Usuarios en América Latina:** cuando la ley de tu país exige una base específica para transferencias internacionales (por ejemplo, en México, Argentina o Colombia), la transferencia se basa en tu consentimiento y en las garantías contractuales con nuestros proveedores.
 

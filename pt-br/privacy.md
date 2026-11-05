@@ -102,7 +102,7 @@ Alguns fornecedores ficam fora do Brasil, da Turquia e do Espaço Econômico Eur
 
 - **Usuários no Brasil:** as transferências se baseiam nos mecanismos do art. 33 da LGPD, incluindo cláusulas contratuais padrão e o seu consentimento específico e destacado (art. 33, VIII).
 - **Usuários no EEE, Reino Unido e Suíça:** as transferências se baseiam na decisão de adequação da Comissão Europeia para o EU-U.S. Data Privacy Framework, quando o fornecedor é certificado, ou nas Cláusulas Contratuais Padrão (art. 46 RGPD) dos termos de tratamento do fornecedor.
-- **Usuários na Turquia:** as transferências seguem o art. 9 da KVKK, com base em garantias adequadas, em especial os contratos padrão divulgados pela autoridade turca. Dados de saúde só são transferidos dentro dessas garantias e com seu consentimento explícito.
+- **Usuários na Turquia:** as transferências seguem o art. 9 da KVKK e se baseiam nos compromissos de proteção de dados dos termos de tratamento dos fornecedores e no consentimento explícito que você dá no app antes que qualquer dado de saúde seja armazenado.
 
 ## 8. Por quanto tempo guardamos
 
