@@ -1,0 +1,15 @@
+---
+layout: default
+title: Legal
+---
+<h1>Gori</h1>
+<ul>
+{% for l in site.languages %}
+  {% assign labels = site.nav[l.code] %}
+  <li><strong>{{ l.name }}</strong>:
+    <a href="{{ '/' | append: l.code | append: '/privacy/' | relative_url }}">{{ labels.privacy }}</a> ·
+    <a href="{{ '/' | append: l.code | append: '/terms/' | relative_url }}">{{ labels.terms }}</a> ·
+    <a href="{{ '/' | append: l.code | append: '/support/' | relative_url }}">{{ labels.support }}</a>
+  </li>
+{% endfor %}
+</ul>

@@ -1,0 +1,28 @@
+title: Gori
+description: Privacy Policy, Terms of Use and Support for the Gori iOS app.
+baseurl: /gori-legal
+url: https://ahmetozgul.github.io
+markdown: kramdown
+kramdown:
+  auto_ids: true
+exclude:
+  - README.md
+
+languages:
+  - code: en
+    name: English
+  - code: tr
+    name: Türkçe
+  - code: de
+    name: Deutsch
+  - code: es
+    name: Español
+  - code: pt-br
+    name: Português (Brasil)
+
+nav:
+  en: { privacy: Privacy Policy, terms: Terms of Use, support: Support, updated: Last updated }
+  tr: { privacy: Gizlilik Politikası, terms: Kullanım Koşulları, support: Destek, updated: Son güncelleme }
+  de: { privacy: Datenschutzerklärung, terms: Nutzungsbedingungen, support: Support, updated: Zuletzt aktualisiert }
+  es: { privacy: Política de privacidad, terms: Términos de uso, support: Soporte, updated: Última actualización }
+  pt-br: { privacy: Política de Privacidade, terms: Termos de Uso, support: Suporte, updated: Última atualização }
