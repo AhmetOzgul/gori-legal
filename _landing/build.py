@@ -13,7 +13,7 @@ here = root / '_landing'
 template = (here / 'template.html').read_text()
 langs = ['en', 'tr', 'de', 'es', 'pt-br']
 en = json.loads((here / 'strings' / 'en.json').read_text())
-keys = set(re.findall(r'\{\{(\w+)\}\}', template)) - {'base', 'legal', 'shot'}
+keys = set(re.findall(r'\{\{(\w+)\}\}', template)) - {'base', 'legal', 'shot', 'path'}
 missing_in_en = keys - set(en)
 if missing_in_en: sys.exit(f'en.json lacks {sorted(missing_in_en)}')
 
@@ -26,7 +26,7 @@ for code in langs:
         # strings are plain text; the template's attributes and text both take them escaped
         out = out.replace('{{' + k + '}}', html.escape(v, quote=True))
     base = './' if code == 'en' else '../'
-    out = out.replace('{{base}}', base).replace('{{legal}}', code).replace('{{shot}}', code)
+    out = out.replace('{{path}}', '' if code == 'en' else code + '/').replace('{{base}}', base).replace('{{legal}}', code).replace('{{shot}}', code)
     # mark the current language in the footer's language list
     cur = 'href="' + (base if code == 'en' else base + code + '/') + '" lang='
     out = out.replace(cur, cur.replace('" lang=', '" aria-current="page" lang='), 1)

@@ -1,7 +1,7 @@
 title: Gori
 description: Privacy Policy, Terms of Use and Support for the Gori iOS app.
-baseurl: /gori-legal
-url: https://ahmetozgul.github.io
+baseurl: ""
+url: https://getgori.com
 markdown: kramdown
 kramdown:
   auto_ids: true
