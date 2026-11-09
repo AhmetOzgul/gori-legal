@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="pt-BR" data-type="software" data-radius="round" data-buttons="tonal" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gori: registro de treinos e acompanhamento corporal para iPhone</title>
+<meta name="description" content="Registre séries com peso, repetições e RIR, acompanhe suas medidas corporais e planeje sua semana com um coach com IA. Sem conta.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gori: registro de treinos e acompanhamento corporal para iPhone">
+<meta property="og:description" content="Registre cada série, acompanhe 8 medidas corporais e planeje sua semana com Gori, o coach com IA.">
+<meta property="og:image" content="../share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/app/icon-64.png" type="image/png">
+<link rel="apple-touch-icon" href="../assets/app/icon-180.png">
+<meta name="theme-color" content="#0a0f1a">
+<!-- <link rel="canonical" href="https://getgori.com/"> -->
+<link rel="alternate" hreflang="en" href="../">
+<link rel="alternate" hreflang="tr" href="../tr/">
+<link rel="alternate" hreflang="de" href="../de/">
+<link rel="alternate" hreflang="es" href="../es/">
+<link rel="alternate" hreflang="pt-BR" href="../pt-br/">
+<meta name="site-kind" content="software">
+<meta name="page-type" content="software">
+<meta name="apple-itunes-app" content="app-id=6829277491">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400..700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/system.css">
+<link rel="stylesheet" href="../assets/ui/cards.css">
+<link rel="stylesheet" href="../assets/motion/motion.css">
+<link rel="stylesheet" href="../assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="../assets/layout/layout.css">
+<link rel="stylesheet" href="../assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #0a0f1a; --p-surface: #1b2232; --p-ink: #f2f3f7; --p-muted: #878b93;
+  --p-accent: #4d9bff; --p-accent-ink: #0a0f1a; --p-action: #4d9bff; --p-action-ink: #0a0f1a;
+  --p-inv-bg: #f2f3f7; --p-inv-surface: #dfe1e5; --p-inv-ink: #0a0f1a; --p-inv-muted: #575b65;
+  --p-inv-accent: #0a0f1a; --p-inv-accent-ink: #f2f3f7; --p-inv-action: #0a0f1a; --p-inv-action-ink: #f2f3f7;
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-text: "Outfit", system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 400;
+  --display-tracking: -0.03em;
+  --display-tracking-xl: -0.04em;
+}
+</style>
+<link rel="stylesheet" href="../assets/app/site.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="../assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="../assets/moments/moments.js">
+<link rel="modulepreload" href="../assets/moments/lib.js">
+<link rel="modulepreload" href="../assets/moments/counter-rolls/moment.js">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<!-- type: software
+     deal: hero product (the 3D phones on a lit stage), nav nav-mega, close close-type, footer footer-dark,
+           rhythm space, buttons tonal, mark: the client's own wordmark; palette: Gori's own dark theme
+           (start.mjs brand), type outfit
+     effect: the hero's three.js scene (five phones holding the app's real screens over an aurora ground)
+     moments: counter-rolls in #body -->
+
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Ir para o conteúdo</a>
+    <a class="nav__logo" href="#top" aria-label="Início do Gori"><img class="logo-word" src="../assets/app/wordmark.svg" alt="Gori" width="70" height="40"></a>
+    <nav class="nav__links" aria-label="Menu principal">
+      <div class="nav__item">
+        <a class="nav__link" href="#workout">Recursos <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-3">
+              <p class="t-label">Treinar</p>
+              <a href="#workout">Registro de treinos<span>Séries, descanso, recordes</span></a>
+              <a href="#coach">Coach com IA<span>Programas semanais e chat</span></a>
+            </div>
+            <div class="menu-col span-3">
+              <p class="t-label">Acompanhar</p>
+              <a href="#body">Corpo<span>Peso, medidas, gordura corporal</span></a>
+              <a href="#progress">Progresso<span>Sequência, resumo semanal, passos</span></a>
+            </div>
+            <a class="menu-card span-3 start-10" href="#coach">
+              <div class="panel panel--shot"><img class="frame__img" src="../assets/app/coach-pt-br.jpg" alt="O chat do Gori propondo duas mudanças em um programa semanal" loading="lazy"></div>
+              <span class="t-card">Gori, o coach com IA</span>
+              <span class="t-small muted">Muda seu plano só depois que você aprova</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#plans">Planos</a></div>
+      <div class="nav__item"><a class="nav__link" href="#faq">Perguntas</a></div>
+      <div class="nav__item"><a class="nav__link" href="../pt-br/support/">Suporte</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="https://apps.apple.com/app/id6829277491">Baixar na App Store</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--product" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text hero__in">
+      <div class="hero__head">
+        <div>
+          <h1 id="hero-h">Registro de treinos e medidas para iPhone</h1>
+          <p class="hero__lead">Registre séries com peso, repetições e RIR, acompanhe 8 medidas corporais e planeje sua semana com Gori, o coach com IA. Sem conta nem e-mail.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="https://apps.apple.com/app/id6829277491"><svg class="apple" viewBox="0 0 17 20" aria-hidden="true"><path fill="currentColor" d="M14.1 10.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9C3.6 4.8 2 5.8 1.1 7.4c-1.9 3.2-.5 8 1.3 10.6.9 1.3 1.9 2.7 3.3 2.6 1.3-.1 1.8-.9 3.4-.9s2 .9 3.4.8c1.4 0 2.3-1.3 3.2-2.6 1-1.5 1.4-2.9 1.4-3-.1 0-2.7-1-3-4.3ZM11.5 3c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.1.1 2.3-.6 3-1.5Z"/></svg>Baixar na App Store</a>
+          <a class="btn btn--secondary" href="#workout">Ver os recursos</a>
+        </div>
+      </div>
+      <div class="hero__stage phones" data-phones role="img" aria-label="Cinco telas de iPhone do Gori: progresso corporal, um treino em andamento, a tela inicial, o chat com o coach com IA e um resumo semanal">
+        <div class="phones__still" aria-hidden="true">
+          <span class="still still--l device"><img src="../assets/app/workout-pt-br.jpg" alt="" fetchpriority="high"></span>
+          <span class="still still--c device"><img src="../assets/app/home-pt-br.jpg" alt="" fetchpriority="high"></span>
+          <span class="still still--r device"><img src="../assets/app/coach-pt-br.jpg" alt="" fetchpriority="high"></span>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section g2m" id="workout" aria-labelledby="workout-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-6 split-copy">
+          <div class="section-head">
+            <h2 id="workout-h">Um registro de treino para cada série. <span class="muted">Peso, repetições e RIR com um toque.</span></h2>
+            <p>O Gori mostra o que você levantou da última vez e sugere a próxima série. &quot;Salvar série&quot; registra; o temporizador de descanso está a um toque.</p>
+          </div>
+          <ul class="rows">
+            <li><span class="rows__name">Peso, repetições e RIR</span><span class="rows__value">kg ou lb</span></li>
+            <li><span class="rows__name">Temporizador de descanso e exercícios por tempo</span><span class="rows__value">cronômetro de sustentação</span></li>
+            <li><span class="rows__name">Recordes pessoais e 1RM estimado</span><span class="rows__value">enquanto você treina</span></li>
+            <li><span class="rows__name">Programa semanal</span><span class="rows__value">vários treinos por dia</span></li>
+          </ul>
+        </div>
+        <div class="span-6 start-7 shots">
+          <figure class="device"><img src="../assets/app/workout-pt-br.jpg" alt="Uma remada com barra em andamento, com a série anterior, os botões de RIR e o botão Salvar série" width="660" height="1434"></figure>
+          <figure class="device device--back"><img src="../assets/app/program-pt-br.jpg" alt="Um programa semanal com Upper A, Lower A, Upper B e Lower B em quatro dias" width="660" height="1434"></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section g2m" id="coach" aria-labelledby="coach-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-6 split-copy">
+          <div class="section-head">
+            <h2 id="coach-h">Gori, o coach com IA, planeja sua semana. <span class="muted">Você aprova cada mudança.</span></h2>
+            <p>Responda a um formulário curto e o Gori escreve um programa semanal completo. Pergunte no chat sobre seu plano ou seus números; nada muda até você tocar em &quot;Aplicar&quot;.</p>
+          </div>
+          <ul class="rows">
+            <li><span class="rows__name">Programa semanal com IA</span><span class="rows__value">Premium</span></li>
+            <li><span class="rows__name">Chat sobre seus dados de treino</span><span class="rows__value">Premium</span></li>
+            <li><span class="rows__name">Mensagens grátis para experimentar</span><span class="rows__value">em toda conta</span></li>
+            <li><span class="rows__name">Histórico do chat</span><span class="rows__value">só no seu iPhone</span></li>
+          </ul>
+        </div>
+        <div class="span-6 start-7 shots">
+          <figure class="device"><img src="../assets/app/coach-pt-br.jpg" alt="O chat do Gori propondo uma mudança no programa, com os botões Aplicar mudanças e Recusar" loading="lazy" width="660" height="1434"></figure>
+          <figure class="device device--back"><img src="../assets/app/home-pt-br.jpg" alt="A tela inicial com o treino de hoje, o cartão de passos e os treinos recentes" loading="lazy" width="660" height="1434"></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="body" aria-labelledby="body-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-6 split-copy">
+          <div class="section-head">
+            <h2 id="body-h">Peso, medidas e composição corporal.</h2>
+            <p>Registre seu peso e suas medidas. O Gori calcula o resto e desenha sua tendência de peso com uma projeção.</p>
+          </div>
+          <dl class="stats body-stats" data-moment="counter-rolls">
+            <div><dt class="t-small muted">medidas corporais, da cintura aos ombros</dt><dd class="t-stat">8</dd></div>
+            <div><dt class="t-small muted">valores calculados: gordura corporal, massa magra, IMC e FFMI</dt><dd class="t-stat">4</dd></div>
+          </dl>
+        </div>
+        <div class="span-6 start-7 shots">
+          <figure class="device"><img src="../assets/app/body-pt-br.jpg" alt="Progresso corporal com o peso atual, um gráfico de tendência de peso, IMC, gordura corporal e FFMI" loading="lazy" width="660" height="1434"></figure>
+          <figure class="device device--back"><img src="../assets/app/training-pt-br.jpg" alt="Uma grade de sequência de treinos e um mapa de calor muscular" loading="lazy" width="660" height="1434"></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="progress" aria-labelledby="progress-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="progress-h">Sequências, resumos semanais e passos diários.</h2>
+        <p>O Gori acompanha seu treino semana a semana e escreve um resumo com os seus próprios números.</p>
+      </div>
+      <div class="grid">
+        <article class="card card--open span-4">
+          <h3>Acompanha sua sequência de treinos</h3>
+          <p>Doze semanas de dias de treino em uma grade, com um mapa de calor muscular embaixo.</p>
+          <div class="panel panel--crop"><img class="frame__img" src="../assets/app/training-pt-br.jpg" alt="A grade de sequência de treinos at 34 weeks" loading="lazy" style="--crop: 18%"></div>
+        </article>
+        <article class="card card--open span-4">
+          <h3>Escreve seu resumo semanal</h3>
+          <p>Toda segunda-feira: treinos, séries, recordes e passos da semana passada, com três notas do Gori.</p>
+          <div class="panel panel--crop"><img class="frame__img" src="../assets/app/review-pt-br.jpg" alt="Um resumo semanal com treinos, séries e novos recordes" loading="lazy" style="--crop: 12%"></div>
+        </article>
+        <article class="card card--open span-4">
+          <h3>Conta seus passos diários</h3>
+          <p>Pelo sensor de movimento, com meta, lembrete e widget na tela de início.</p>
+          <div class="panel panel--crop"><img class="frame__img" src="../assets/app/home-pt-br.jpg" alt="O cartão de passos com a meta diária" loading="lazy" style="--crop: 36%"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="plans" aria-labelledby="plans-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="plans-h">Planos Grátis e Premium.</h2>
+        <p>Registrar é grátis e ilimitado. O Premium adiciona o coach com IA e a análise dos seus dados, mensal ou anual, pelo preço mostrado na App Store.</p>
+      </div>
+      <div class="grid">
+        <article class="card plan-card span-6">
+          <h3>Gori Grátis</h3>
+          <ul class="ticks">
+            <li>Treinos, programas, medidas, peso e passos ilimitados</li>
+            <li>Histórico de treinos dos últimos 90 dias</li>
+            <li>Sequência de treinos, IMC e calorias</li>
+            <li>Mapa muscular e biblioteca de exercícios</li>
+          </ul>
+        </article>
+        <article class="card plan-card plan-card--pro span-6">
+          <img class="plan-card__gori" src="../assets/app/mascot-premium.png" alt="Gori, o mascote gorila roxo, usando uma coroa" width="180" height="180" loading="lazy">
+          <h3>Gori Premium</h3>
+          <ul class="ticks">
+            <li>Chat com o coach com IA e programas semanais com IA</li>
+            <li>Histórico completo com gráficos de 1RM estimado e peso máximo</li>
+            <li>Gordura corporal, massa magra e FFMI</li>
+            <li>Mapa de calor muscular, séries semanais e linha do tempo de recordes</li>
+            <li>Todos os resumos semanais completos e sugestões para a próxima série</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-6">
+          <div class="section-head">
+            <h2 id="faq-h">Perguntas sobre o Gori.</h2>
+            <p>Para todo o resto: <a class="link" href="../pt-br/support/">a página de suporte</a>.</p>
+          </div>
+          <img class="faq__gori" src="../assets/app/mascot-think.png" alt="Gori, o mascote gorila roxo, pensando com a mão no queixo" width="200" height="200" loading="lazy">
+        </div>
+        <div class="faq faq--cols span-6 start-7">
+          <div class="faq__item"><h3>Preciso de uma conta para usar o Gori?</h3><p>Não. O Gori começa sem nome, e-mail ou senha, com uma conta anônima ligada a este iPhone. É para maiores de 18 anos.</p></div>
+          <div class="faq__item"><h3>O Gori funciona offline?</h3><p>Sim. Tudo é salvo primeiro no seu iPhone e sincronizado quando você volta a ficar online. O coach com IA precisa de conexão.</p></div>
+          <div class="faq__item"><h3>Em quais iPhones o Gori funciona?</h3><p>Em iPhones com iOS 26 ou posterior. Não há versão para Android.</p></div>
+                    <div class="faq__item"><h3>Quais idiomas o Gori fala?</h3><p>Português do Brasil, inglês, turco, alemão e espanhol.</p></div>
+          <div class="faq__item"><h3>Onde ficam salvos os chats com o coach?</h3><p>Só no seu iPhone. A OpenAI recebe cada mensagem para respondê-la, sem o ID da sua conta ou seus dados de contato.</p></div>
+          <div class="faq__item"><h3>Como excluo meus dados do Gori?</h3><p>Exclua sua conta na aba Perfil. O Gori então remove seus dados dos servidores.</p></div>
+          <div class="faq__item"><h3>Como cancelo o Gori Premium?</h3><p>Em Ajustes do iOS › Conta Apple › Assinaturas. Apagar o app não cancela a assinatura.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--dark g2m" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Baixe o Gori na App Store.</h2>
+        <p>Download grátis, para iPhones com iOS 26 ou posterior.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="https://apps.apple.com/app/id6829277491">Baixar na App Store<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top" aria-label="Início do Gori"><img class="logo-word" src="../assets/app/wordmark.svg" alt="Gori" width="70" height="40"></a>
+          <p class="footer__lede">Registro de treinos, acompanhamento corporal e coach com IA para iPhone, feito por Ahmet Özgül na Turquia.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>App</h3><ul><li><a href="#workout">Registro de treinos</a></li><li><a href="#coach">Coach com IA</a></li><li><a href="#body">Corpo</a></li><li><a href="#plans">Planos</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Ajuda</h3><ul><li><a href="#faq">Perguntas</a></li><li><a href="../pt-br/support/">Suporte</a></li><li><a href="mailto:ahmetozgultr@gmail.com">Suporte por e-mail</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Legal</h3><ul><li><a href="../pt-br/privacy/">Política de Privacidade</a></li><li><a href="../pt-br/terms/">Termos de Uso</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Idioma</h3><ul><li><a href="../" lang="en">English</a></li><li><a href="../tr/" lang="tr">Türkçe</a></li><li><a href="../de/" lang="de">Deutsch</a></li><li><a href="../es/" lang="es">Español</a></li><li><a href="../pt-br/" aria-current="page" lang="pt-BR">Português</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Ahmet Özgül &nbsp; <a href="../pt-br/privacy/">Privacidade</a> &nbsp; <a href="../pt-br/terms/">Termos</a></span>
+        <div class="socials"></div>
+        <span>Apple e App Store são marcas comerciais da Apple Inc.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Ações rápidas">
+  <a class="btn btn--primary" href="https://apps.apple.com/app/id6829277491">Baixar na App Store</a>
+</nav>
+
+<script type="module" src="../assets/system.js"></script>
+<script type="module" src="../assets/motion/motion.js"></script>
+<script type="module" src="../assets/layout/layout.js"></script>
+<script type="module" src="../assets/app/phones.js"></script>
+</body>
+</html>
