@@ -44,6 +44,7 @@ Uygulamayı aynı cihazda silip yeniden yüklerseniz, uygulama bu tanımlayıcı
 | Profil | cinsiyet, doğum tarihi (yaşınız kullanılır), antrenman hedefi, deneyim seviyesi, birim tercihi, dil, tema | siz |
 | **Sağlık ve fitness verileri** (özel nitelikli kişisel veri) | vücut ağırlığı, vücut ölçüleri (örneğin bel, yağ oranı, yağsız kütle), antrenmanlar, egzersizler, setler, tekrarlar, ağırlıklar, dinlenme ve süre, antrenman programları, notlar, günlük adım sayıları, yapay zekâya belirttiğiniz sakatlıklar veya kısıtlamalar | siz. Adım sayıları iPhone'unuzun hareket sensöründen alınır. |
 | Yapay zekâ koçu içeriği | koça gönderdiğiniz mesajlar, eklediğiniz özetler (antrenman özeti, vücut ölçüleri, program, güç gelişimi, haftalık özet) ve cevaplar | siz ve yapay zekâ |
+| Bildirilen koç cevapları | bir koç cevabını bildirirseniz: o cevap, ondan önceki mesajınız, seçtiğiniz sebep, isteğe bağlı notunuz ve bildirimin zamanı | siz |
 | Haftalık özetler | antrenman, kilo ve adım verilerinizden hesaplanan haftalık istatistikler ve yapay zekânın yazdığı yorum | sunucumuz hesaplar |
 | Bildirim verileri | bildirim izni, hatırlatma saati, saat dilimi, dil, uygulama sürümü | cihazınız ve ayarlarınız |
 | Satın alma verileri | abonelik durumu, ürün, satın alma ve yenileme tarihleri, mağaza işlem kimlikleri. Kart veya ödeme bilgileriniz bize hiç ulaşmaz. | RevenueCat aracılığıyla Apple |
@@ -52,7 +53,7 @@ Uygulamayı aynı cihazda silip yeniden yüklerseniz, uygulama bu tanımlayıcı
 
 **Toplamadığımız veriler:** ad, e-posta adresi, telefon numarası, kesin veya yaklaşık konum (Analytics, yalnızca rızanızla ve IP adresinizden yalnızca ülkeyi çıkarır), rehber, fotoğraflar, reklam tanımlayıcınız (IDFA) ve Apple Sağlık verileri.
 
-**Yalnızca cihazınızda tutulanlar:** yapay zekâ koçu sohbet geçmişiniz ve widget verileriniz. Koç mesajları cevap üretilmesi için sunucumuz üzerinden OpenAI'a iletilir (bkz. bölüm 5), ancak sohbet geçmişinin kendisi sunucumuzda saklanmaz.
+**Yalnızca cihazınızda tutulanlar:** yapay zekâ koçu sohbet geçmişiniz ve widget verileriniz. Koç mesajları cevap üretilmesi için sunucumuz üzerinden OpenAI'a iletilir (bkz. bölüm 5), ancak sohbet geçmişinin kendisi sunucumuzda saklanmaz. **İstisna:** bir koç cevabını bildirirseniz (uzun basma › Bildir), o cevap ve ondan önceki mesajınız, seçtiğiniz sebep ve eklediğiniz not ile birlikte incelememiz için sunucumuza gönderilir ve hesap kimliğinizle saklanır.
 
 ## 4. İşleme amaçları ve hukuki sebepler
 
@@ -63,6 +64,7 @@ Uygulamayı aynı cihazda silip yeniden yüklerseniz, uygulama bu tanımlayıcı
 | Antrenman hatırlatmaları ve haftalık özet bildirimleri | bildirim verileri, hesap kimliği | sözleşme (md. 5/2-c). Bildirimler yalnızca iOS'ta bildirimlere izin verdikten sonra gönderilir. | sözleşme (md. 6/1-b) |
 | Abonelik: premium durumunun kontrolü ve geri yüklenmesi | satın alma verileri, hesap kimliği | sözleşme (md. 5/2-c), hukuki yükümlülük (md. 5/2-ç) | sözleşme (md. 6/1-b), hukuki yükümlülük (md. 6/1-c) |
 | Kötüye kullanımın önlenmesi: yapay zekâya gönderilen serbest metnin denetlenmesi, kullanım limitleri, ücretsiz denemenin tekrar tekrar kullanılmasının önlenmesi | yapay zekâ girdileri, hesap kimliği, cihaz tanımlayıcısının tek yönlü özeti (hash), kullanılan ücretsiz mesaj sayısı | temel hak ve özgürlüklerinize zarar vermemek kaydıyla veri sorumlusunun meşru menfaati (md. 5/2-f) | meşru menfaat (md. 6/1-f) |
+| Güvenlik: bildirdiğiniz koç cevaplarının incelenmesi, kötüye kullanımın ele alınması ve koçun daha güvenli hale getirilmesi | bildirilen koç cevapları, hesap kimliği | meşru menfaat (md. 5/2-f); içerdikleri sağlık verileri için açık rıza (md. 6) | meşru menfaat (md. 6/1-f); içerdikleri sağlık verileri için açık rıza (md. 9/2-a) |
 | Hataları düzeltmek ve uygulamayı geliştirmek için çökme raporları ve kullanım analitiği | tanılama, kullanım analitiği | **açık rıza** (md. 5/1) | **rıza** (md. 6/1-a) |
 | Rızanızı verdiğinizi, ne zaman ve hangi metne verdiğinizi ispatlamak | rıza kayıtları | bir hakkın tesisi, kullanılması veya korunması (md. 5/2-e) | rızayı ispat etme hukuki yükümlülüğü (md. 6/1-c ile md. 7/1) |
 | Başvurularınızı yanıtlamak ve mevzuata uymak | mesajınız, hesap kimliği | hukuki yükümlülük (md. 5/2-ç), bir hakkın tesisi, kullanılması veya korunması (md. 5/2-e) | hukuki yükümlülük (md. 6/1-c), meşru menfaat (md. 6/1-f) |
@@ -117,6 +119,7 @@ Yukarıdaki sağlayıcıların bir kısmı Türkiye ve Avrupa Ekonomik Alanı (A
 ## 8. Saklama süreleri
 
 - **Hesap, profil, sağlık ve fitness verileri:** hesabınız var olduğu sürece. Uygulamadan hesabınızı sildiğinizde veritabanımızdan hemen silinir (aşağıdaki rıza kayıtları hariç).
+- **Bildirilen koç cevapları:** hesabınız var olduğu sürece; hesabınızı sildiğinizde veritabanımızdan silinir.
 - **Rıza kayıtları:** hesabınız var olduğu sürece. Hesabınızı sildiğinizde rızanızın geri alındığını gösteren bir kayıt ekler, ardından kayıtları hesabınızdan ayırırız: yanlarında yalnızca hesap kimliğinizin tek yönlü özeti (hash) kalır, böylece bize hesap kimliğinizi gönderirseniz yine bulunabilirler. Bir uyuşmazlıkta rızanızı ispat edebilmek için (KVKK md. 5/2-e) silme tarihinden itibaren **3 yıl** saklanır, ardından otomatik silinir. Sağlık verisi içermez.
 - **Teknik silme kayıtları** (eşitlemenin tutarlı kalması için hangi kayıtların silindiğini gösteren kayıtlar): 30 gün sonra silinir.
 - **Altyapı sağlayıcımızın tuttuğu yedekler:** sağlayıcının yedekleme döngüsü içinde, en geç 30 gün içinde üzerine yazılır.

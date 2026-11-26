@@ -44,6 +44,7 @@ Wenn du die App auf demselben Gerät löschst und neu installierst, verbindet di
 | Profil | Geschlecht, Geburtsdatum (wir nutzen dein Alter), Trainingsziel, Erfahrungslevel, Einheiten, Sprache, Design | du |
 | **Gesundheits- und Fitnessdaten** | Körpergewicht, Körpermaße (z. B. Taille, Körperfettanteil, fettfreie Masse), Workouts, Übungen, Sätze, Wiederholungen, Gewichte, Pausen und Dauer, Trainingspläne, Notizen, tägliche Schritte, Verletzungen oder Einschränkungen, die du der KI nennst | du. Die Schritte stammen vom Bewegungssensor deines iPhones. |
 | Inhalte des KI-Coaches | Nachrichten an den KI-Coach, angehängte Zusammenfassungen (Trainingsübersicht, Körperwerte, Plan, Kraftentwicklung, Wochenrückblick) und die Antworten | du und die KI |
+| Gemeldete Coach-Antworten | wenn du eine Coach-Antwort meldest: diese Antwort, deine Nachricht davor, der gewählte Grund, deine optionale Notiz und der Zeitpunkt der Meldung | du |
 | Wochenrückblicke | aus Workouts, Gewicht und Schritten berechnete Wochenstatistiken und der KI-Kommentar | von unserem Server berechnet |
 | Benachrichtigungsdaten | Benachrichtigungserlaubnis, Erinnerungszeit, Zeitzone, Sprache, App-Version | dein Gerät und deine Einstellungen |
 | Kaufdaten | Abo-Status, Produkt, Kauf- und Verlängerungsdatum, Store-Transaktionskennungen. Karten- oder Zahlungsdaten erhalten wir nie. | Apple über RevenueCat |
@@ -52,7 +53,7 @@ Wenn du die App auf demselben Gerät löschst und neu installierst, verbindet di
 
 **Nicht erhoben:** Name, E-Mail-Adresse, Telefonnummer, genauer oder ungefährer Standort (Analytics leitet aus deiner IP-Adresse nur das Land ab, und nur mit Einwilligung), Kontakte, Fotos, Werbe-ID (IDFA) und Daten aus Apple Health.
 
-**Nur auf deinem Gerät gespeichert:** dein Chatverlauf mit dem KI-Coach und deine Widget-Daten. Coach-Nachrichten werden zur Beantwortung über unseren Server an OpenAI weitergeleitet (siehe Abschnitt 5), der Verlauf selbst wird aber nicht auf unserem Server gespeichert.
+**Nur auf deinem Gerät gespeichert:** dein Chatverlauf mit dem KI-Coach und deine Widget-Daten. Coach-Nachrichten werden zur Beantwortung über unseren Server an OpenAI weitergeleitet (siehe Abschnitt 5), der Verlauf selbst wird aber nicht auf unserem Server gespeichert. **Ausnahme:** Meldest du eine Coach-Antwort (lange drücken › Melden), werden diese Antwort und deine Nachricht davor zusammen mit dem Grund und einer eventuellen Notiz an unseren Server gesendet und mit deiner Konto-ID gespeichert, damit wir sie prüfen können.
 
 ## 4. Zwecke und Rechtsgrundlagen
 
@@ -63,6 +64,7 @@ Wenn du die App auf demselben Gerät löschst und neu installierst, verbindet di
 | Trainingserinnerungen und Benachrichtigungen zum Wochenrückblick | Benachrichtigungsdaten, Konto-ID | Vertrag (Art. 6 Abs. 1 lit. b). Benachrichtigungen erst nach deiner Erlaubnis in iOS. | Vertrag (Art. 5 Abs. 2 lit. c) |
 | Abonnements: Prüfen und Wiederherstellen des Premium-Status | Kaufdaten, Konto-ID | Vertrag (Art. 6 Abs. 1 lit. b), rechtliche Pflicht (Art. 6 Abs. 1 lit. c) | Vertrag, rechtliche Pflicht (Art. 5 Abs. 2 lit. c, ç) |
 | Missbrauchsvermeidung: Moderation von Freitext an die KI, Nutzungslimits, Verhindern wiederholter Nutzung der Gratis-Testphase | KI-Eingaben, Konto-ID, Einweg-Hash der Gerätekennung, Zahl der genutzten Gratis-Nachrichten | berechtigtes Interesse an einem sicheren, fairen Dienst (Art. 6 Abs. 1 lit. f) | berechtigtes Interesse (Art. 5 Abs. 2 lit. f) |
+| Sicherheit: Prüfen der Coach-Antworten, die du meldest, Umgang mit Missbrauch und ein sichererer Coach | gemeldete Coach-Antworten, Konto-ID | berechtigtes Interesse an einem sicheren Dienst (Art. 6 Abs. 1 lit. f); ausdrückliche Einwilligung (Art. 9 Abs. 2 lit. a) für enthaltene Gesundheitsdaten | berechtigtes Interesse (Art. 5 Abs. 2 lit. f); ausdrückliche Einwilligung (Art. 6) für enthaltene Gesundheitsdaten |
 | Absturzberichte und Nutzungsanalyse zur Fehlerbehebung und Verbesserung | Diagnose, Nutzungsanalyse | **Einwilligung** (Art. 6 Abs. 1 lit. a; § 25 Abs. 1 TDDDG) | ausdrückliche Einwilligung (Art. 5 Abs. 1) |
 | Nachweis, dass, wann und zu welchem Wortlaut du eingewilligt hast | Einwilligungsnachweise | rechtliche Pflicht, die Einwilligung nachweisen zu können (Art. 6 Abs. 1 lit. c i. V. m. Art. 7 Abs. 1) | Begründung, Ausübung oder Schutz eines Rechts (Art. 5 Abs. 2 lit. e) |
 | Beantwortung deiner Anfragen, Einhaltung von Gesetzen | deine Nachricht, Konto-ID | rechtliche Pflicht (Art. 6 Abs. 1 lit. c), berechtigtes Interesse (Art. 6 Abs. 1 lit. f) | rechtliche Pflicht, Rechtsverteidigung (Art. 5 Abs. 2 lit. ç, e) |
@@ -115,6 +117,7 @@ Einige Anbieter sitzen außerhalb der Türkei und des Europäischen Wirtschaftsr
 ## 8. Speicherdauer
 
 - **Konto-, Profil-, Gesundheits- und Fitnessdaten:** solange dein Konto besteht. Löschst du dein Konto in der App, werden sie sofort aus unserer Datenbank gelöscht (außer den Einwilligungsnachweisen, siehe unten).
+- **Gemeldete Coach-Antworten:** solange dein Konto besteht; sie werden aus unserer Datenbank gelöscht, wenn du dein Konto löschst.
 - **Einwilligungsnachweise:** solange dein Konto besteht. Löschst du dein Konto, fügen wir einen Nachweis über den Widerruf hinzu und trennen die Nachweise dann von deinem Konto: Bei ihnen bleibt nur ein Einweg-Hash deiner Konto-ID, sodass sie sich noch finden lassen, wenn du uns deine Konto-ID schickst. Wir bewahren sie **3 Jahre** nach der Löschung als Nachweis deiner Einwilligung für den Streitfall auf (Art. 5 Abs. 2 lit. e KVKK), danach werden sie automatisch gelöscht. Sie enthalten keine Gesundheitsdaten.
 - **Technische Löschprotokolle** (welche Einträge gelöscht wurden, damit Geräte und Backups konsistent bleiben): nach 30 Tagen gelöscht.
 - **Backups** unseres Infrastrukturanbieters: werden im Backup-Zyklus des Anbieters überschrieben, spätestens nach 30 Tagen.

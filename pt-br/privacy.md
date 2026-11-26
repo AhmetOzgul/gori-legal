@@ -44,6 +44,7 @@ Se você apagar o app e instalá-lo de novo no mesmo dispositivo, esse identific
 | Perfil | gênero, data de nascimento (usamos sua idade), objetivo, nível de experiência, unidades, idioma, tema | você |
 | **Dados de saúde e condicionamento físico** | peso corporal, medidas corporais (ex.: cintura, percentual de gordura, massa magra), treinos, exercícios, séries, repetições, cargas, descanso e duração, programas, notas, passos diários, lesões ou limitações que você mencionar à IA | você. Os passos vêm do sensor de movimento do seu iPhone. |
 | Conteúdo do coach de IA | mensagens enviadas ao coach de IA, resumos anexados (resumo de treino, métricas corporais, programa, evolução de força, resumo semanal) e as respostas | você e a IA |
+| Respostas do coach denunciadas | se você denunciar uma resposta do coach: essa resposta, sua mensagem anterior, o motivo escolhido, sua observação opcional e o horário da denúncia | você |
 | Resumos semanais | estatísticas semanais calculadas a partir dos seus treinos, peso e passos, e o comentário escrito pela IA | calculados pelo nosso servidor |
 | Dados de notificações | permissão de notificações, horário do lembrete, fuso horário, idioma, versão do app | seu dispositivo e ajustes |
 | Dados de compra | status da assinatura, produto, datas de compra e renovação, identificadores de transação da loja. Nunca recebemos dados do seu cartão ou pagamento. | Apple, por meio da RevenueCat |
@@ -52,7 +53,7 @@ Se você apagar o app e instalá-lo de novo no mesmo dispositivo, esse identific
 
 **Não coletamos:** nome, e-mail, telefone, localização precisa ou aproximada (o Analytics deduz só o país a partir do seu endereço IP, e só com consentimento), contatos, fotos, identificador de publicidade (IDFA) nem dados do app Saúde da Apple.
 
-**Armazenado só no seu dispositivo:** o histórico do chat com o coach de IA e os dados do widget. As mensagens ao coach passam pelo nosso servidor até a OpenAI para gerar a resposta (veja a seção 5), mas o histórico em si não é armazenado no nosso servidor.
+**Armazenado só no seu dispositivo:** o histórico do chat com o coach de IA e os dados do widget. As mensagens ao coach passam pelo nosso servidor até a OpenAI para gerar a resposta (veja a seção 5), mas o histórico em si não é armazenado no nosso servidor. **Exceção:** se você denunciar uma resposta do coach (toque longo › Denunciar), essa resposta e sua mensagem anterior, junto com o motivo e a observação que você adicionar, são enviadas ao nosso servidor e armazenadas com seu ID de conta para que possamos analisá-las.
 
 ## 4. Finalidades e bases legais
 
@@ -63,6 +64,7 @@ Se você apagar o app e instalá-lo de novo no mesmo dispositivo, esse identific
 | Lembretes de treino e notificações do resumo semanal | dados de notificações, ID da conta | execução de contrato (art. 7, V). Só depois que você permitir as notificações no iOS. | contrato |
 | Assinaturas: verificar e restaurar o status premium | dados de compra, ID da conta | contrato (art. 7, V), obrigação legal (art. 7, II) | contrato, obrigação legal |
 | Prevenção de abusos: moderação do texto livre enviado à IA, limites de uso, impedir o uso repetido do teste gratuito | entradas de IA, ID da conta, hash unidirecional do identificador do dispositivo, número de mensagens gratuitas usadas | legítimo interesse (art. 7, IX) e prevenção à fraude e segurança do titular (art. 11, II, g) | legítimo interesse (RGPD art. 6.1.f; KVKK art. 5.2.f) |
+| Segurança: analisar as respostas do coach que você denuncia, lidar com abusos e tornar o coach mais seguro | respostas do coach denunciadas, ID da conta | legítimo interesse (art. 7, IX); consentimento (art. 11, I) para os dados de saúde que contiverem | legítimo interesse (RGPD art. 6.1.f; KVKK art. 5.2.f); consentimento explícito para os dados de saúde que contiverem |
 | Relatórios de falhas e análise de uso para corrigir erros e melhorar o app | diagnóstico, análise de uso | **consentimento** (art. 7, I) | consentimento (RGPD art. 6.1.a; KVKK art. 5.1) |
 | Comprovar que você deu seu consentimento, quando e a qual texto | registros de consentimento | cumprimento de obrigação legal, pois cabe a nós provar o consentimento (art. 7, II, e art. 8, § 2º), exercício regular de direitos (art. 7, VI) | obrigação legal de demonstrar o consentimento (RGPD art. 6.1.c com art. 7.1); constituição, exercício ou defesa de um direito (KVKK art. 5.2.e) |
 | Responder às suas solicitações e cumprir a lei | sua mensagem, ID da conta | obrigação legal (art. 7, II), exercício regular de direitos (art. 7, VI) | obrigação legal, defesa de direitos |
@@ -115,6 +117,7 @@ Alguns fornecedores ficam fora do Brasil, da Turquia e do Espaço Econômico Eur
 ## 8. Por quanto tempo guardamos
 
 - **Dados de conta, perfil, saúde e condicionamento físico:** enquanto sua conta existir. Ao excluir a conta no app, eles são apagados imediatamente do nosso banco de dados (exceto os registros de consentimento, abaixo).
+- **Respostas do coach denunciadas:** enquanto sua conta existir; são apagadas do nosso banco de dados ao excluir a conta.
 - **Registros de consentimento:** enquanto sua conta existir. Ao excluir a conta, adicionamos um registro de que você revogou o consentimento e depois separamos os registros da sua conta: fica com eles só um hash unidirecional do seu ID de conta, para que ainda possam ser encontrados se você nos enviar seu ID de conta. Nós os guardamos por **3 anos** após a exclusão como prova do seu consentimento em caso de disputa (art. 16, I, LGPD; art. 5.2.e KVKK) e depois eles são apagados automaticamente. Não contêm dados de saúde.
 - **Registros técnicos de exclusão** (quais registros foram apagados, para manter dispositivos e backups consistentes): apagados após 30 dias.
 - **Backups** do provedor de infraestrutura: sobrescritos no ciclo do provedor, em no máximo 30 dias.

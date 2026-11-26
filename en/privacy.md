@@ -44,6 +44,7 @@ If you delete the app and install it again on the same device, the Keychain iden
 | Profile | gender, date of birth (we use your age), training goal, experience level, preferred units, language, theme | you |
 | **Health and fitness data** | body weight, body measurements (for example waist, body fat percentage, lean mass), workouts, exercises, sets, repetitions, weights, rest and duration, training programs, notes, daily step counts, injuries or limitations you mention to the AI | you; step counts come from your iPhone's motion sensor |
 | AI coach content | messages you send to the AI coach and the summaries you attach (training summary, body metrics, program, strength progress, weekly review), and the answers | you and the AI |
+| Reported coach answers | if you report a coach answer: that answer, your message before it, the reason you chose, your optional note and the time of the report | you |
 | Weekly reviews | weekly statistics calculated from your workouts, weight and steps, and the AI-written comment | calculated by our server |
 | Notification data | whether notifications are allowed, reminder time, time zone, language, app version | your device and settings |
 | Purchase data | subscription status, product, purchase and renewal dates, store transaction identifiers. We never receive your card or payment details. | Apple via RevenueCat |
@@ -52,7 +53,7 @@ If you delete the app and install it again on the same device, the Keychain iden
 
 **What we do not collect:** name, e-mail address, phone number, precise or approximate location (Analytics derives only the country from your IP address, and only with consent), contacts, photos, your advertising identifier (IDFA), or data from Apple Health.
 
-**Stored only on your device:** your AI coach chat history and your widget data. Coach messages do pass through our server to OpenAI to produce an answer (see section 5), but the conversation history itself is not stored on our server.
+**Stored only on your device:** your AI coach chat history and your widget data. Coach messages do pass through our server to OpenAI to produce an answer (see section 5), but the conversation history itself is not stored on our server. **Exception:** if you report a coach answer (long press › Report), that answer and your message before it, together with the reason and any note you add, are sent to our server and stored with your account ID so that we can review them.
 
 ## 4. Why we process your data and on what legal basis
 
@@ -63,6 +64,7 @@ If you delete the app and install it again on the same device, the Keychain iden
 | Workout reminders and weekly review notifications | notification data, account ID | contract (Art. 6(1)(b)); notifications only after you allow them in iOS | contract (Art. 5(2)(c)) |
 | Subscriptions: checking and restoring premium status | purchase data, account ID | contract (Art. 6(1)(b)); legal obligations (Art. 6(1)(c)) | contract (Art. 5(2)(c)); legal obligation (Art. 5(2)(ç)) |
 | Abuse prevention: content moderation of free text sent to the AI, AI usage limits, preventing repeated use of the free trial | AI inputs, account ID, a one-way hash of the device identifier, number of free messages used | legitimate interest in a secure, fair service (Art. 6(1)(f)) | legitimate interest (Art. 5(2)(f)) |
+| Safety: reviewing coach answers you report, handling abuse and making the coach safer | reported coach answers, account ID | legitimate interest in a safe service (Art. 6(1)(f)); explicit consent (Art. 9(2)(a)) for health data they contain | legitimate interest (Art. 5(2)(f)); explicit consent (Art. 6) for health data they contain |
 | Crash reports and usage analytics to fix errors and improve the app | diagnostics, usage analytics | **consent** (Art. 6(1)(a)) | **explicit consent** (Art. 5(1)) |
 | Proving that you gave your consent, when and to which wording | consent records | legal obligation to be able to demonstrate consent (Art. 6(1)(c) with Art. 7(1)) | establishing, exercising or defending a right (Art. 5(2)(e)) |
 | Responding to your requests and complying with the law | your message, account ID | legal obligation (Art. 6(1)(c)); legitimate interest (Art. 6(1)(f)) | legal obligation (Art. 5(2)(ç)); establishing, exercising or defending a right (Art. 5(2)(e)) |
@@ -115,6 +117,7 @@ Some of the providers above are located, or process data, outside Türkiye and o
 ## 8. How long we keep data
 
 - **Account, profile, health and fitness data:** as long as your account exists. When you delete your account in the app, it is deleted from our database immediately (except the consent records below).
+- **Reported coach answers:** as long as your account exists; deleted from our database when you delete your account.
 - **Consent records:** as long as your account exists. When you delete your account, we add a record that your consent was withdrawn, then separate the records from your account: only a one-way hash of your account ID stays with them, so they can still be found if you send us your account ID. We keep them for **3 years** after the deletion as proof of your consent in case of a dispute (KVKK Art. 5(2)(e)), then they are deleted automatically. They contain no health data.
 - **Technical deletion records** (which rows were deleted, so sync stays consistent): deleted after 30 days.
 - **Backups** kept by our infrastructure provider: overwritten within the provider's backup cycle, at most 30 days.
