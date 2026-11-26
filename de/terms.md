@@ -4,12 +4,12 @@ lang: de
 doc: terms
 title: Nutzungsbedingungen
 permalink: /de/terms/
-updated: 2026-11-05
+updated: 2026-11-26
 ---
 
 # Nutzungsbedingungen
 
-Diese Nutzungsbedingungen („Bedingungen“) gelten für die Nutzung der iOS-App Gori („Gori“, „die App“). Gori wird von **Ahmet Özgül** angeboten, einem unabhängigen Entwickler mit Sitz in der Republik Türkei („wir“), Hançerli Mahallesi, Atatürk Bulvarı No: 112/9, İlkadım/Samsun, Türkiye. Kontakt: [ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com).
+Diese Nutzungsbedingungen („Bedingungen“) gelten für die Nutzung der iOS-App Gori („Gori“, „die App“). Gori wird von **Ahmet Özgül** angeboten, einem unabhängigen Entwickler mit Sitz in der Republik Türkei („wir“), Hançerli Mahallesi, Atatürk Bulvarı No: 112/9, İlkadım/Samsun, Türkiye. Kontakt: [info@getgori.com](mailto:info@getgori.com).
 
 Mit der Nutzung von Gori akzeptierst du diese Bedingungen. Wenn du sie nicht akzeptierst, nutze die App bitte nicht.
 
@@ -93,7 +93,7 @@ Wir können diese Bedingungen anpassen, etwa bei neuen Funktionen oder Rechtsän
 
 Es gilt das Recht der Republik Türkei. Als Verbraucher mit Wohnsitz in einem anderen Land behältst du den Schutz der zwingenden Verbraucherschutzvorschriften deines Wohnsitzlandes. Verbraucher in der EU können vor den Gerichten ihres Wohnsitzlandes klagen.
 
-Bitte kontaktiere uns vor formellen Schritten unter [ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com). Die meisten Probleme lassen sich schnell lösen. Wir sind weder verpflichtet noch bereit, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+Bitte kontaktiere uns vor formellen Schritten unter [info@getgori.com](mailto:info@getgori.com). Die meisten Probleme lassen sich schnell lösen. Wir sind weder verpflichtet noch bereit, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
 
 ## 13. Schlussbestimmungen
 

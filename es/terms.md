@@ -4,12 +4,12 @@ lang: es
 doc: terms
 title: Términos de uso
 permalink: /es/terms/
-updated: 2026-11-05
+updated: 2026-11-26
 ---
 
 # Términos de uso
 
-Estos Términos de uso («Términos») se aplican al uso de la app de iOS Gori («Gori», «la app»). Gori la ofrece **Ahmet Özgül**, desarrollador independiente establecido en la República de Turquía («nosotros»), Hançerli Mahallesi, Atatürk Bulvarı No: 112/9, İlkadım/Samsun, Türkiye. Contacto: [ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com).
+Estos Términos de uso («Términos») se aplican al uso de la app de iOS Gori («Gori», «la app»). Gori la ofrece **Ahmet Özgül**, desarrollador independiente establecido en la República de Turquía («nosotros»), Hançerli Mahallesi, Atatürk Bulvarı No: 112/9, İlkadım/Samsun, Türkiye. Contacto: [info@getgori.com](mailto:info@getgori.com).
 
 Al usar Gori aceptas estos Términos. Si no los aceptas, no uses la app.
 
@@ -93,7 +93,7 @@ Podemos actualizar estos Términos, por ejemplo cuando cambien las funciones o l
 
 Estos Términos se rigen por las leyes de la República de Turquía. Si eres consumidor y vives en otro país, conservas la protección de las normas imperativas de consumo de tu país de residencia, y puedes acudir a los tribunales de tu país de residencia.
 
-Antes de iniciar cualquier acción formal, escríbenos a [ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com). La mayoría de los problemas se resuelven rápido. No estamos obligados ni dispuestos a participar en procedimientos de resolución de litigios ante una entidad de resolución alternativa de consumo.
+Antes de iniciar cualquier acción formal, escríbenos a [info@getgori.com](mailto:info@getgori.com). La mayoría de los problemas se resuelven rápido. No estamos obligados ni dispuestos a participar en procedimientos de resolución de litigios ante una entidad de resolución alternativa de consumo.
 
 ## 13. Disposiciones finales
 

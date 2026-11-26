@@ -4,7 +4,7 @@ lang: de
 doc: privacy
 title: Datenschutzerklärung
 permalink: /de/privacy/
-updated: 2026-11-05
+updated: 2026-11-26
 ---
 
 # Datenschutzerklärung
@@ -26,7 +26,7 @@ Verantwortlicher für die hier beschriebenen Daten ist **Ahmet Özgül**, ein un
 
 Anschrift: Hançerli Mahallesi, Atatürk Bulvarı No: 112/9, İlkadım/Samsun, Türkiye
 
-Kontakt für alle Datenschutzfragen: **[ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com)**
+Kontakt für alle Datenschutzfragen: **[info@getgori.com](mailto:info@getgori.com)**
 
 ## 2. So funktioniert dein Konto
 
@@ -133,7 +133,7 @@ Verbindungen sind verschlüsselt (TLS). Der Datenbankzugriff ist durch Row-Level
 
 ## 10. Deine Rechte
 
-Die meisten Daten kannst du direkt in der App ansehen und bearbeiten. Mit **Profil › Konto löschen** löschst du jederzeit alles. Je nach Wohnort hast du außerdem die folgenden Rechte. Schreib dafür an [ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com) und gib die in der App angezeigte **Konto-ID** an (Einstellungen › Datenschutz), da wir ein anonymes Konto sonst nicht zuordnen können. Wir antworten kostenlos innerhalb von 30 Tagen.
+Die meisten Daten kannst du direkt in der App ansehen und bearbeiten. Mit **Profil › Konto löschen** löschst du jederzeit alles. Je nach Wohnort hast du außerdem die folgenden Rechte. Schreib dafür an [info@getgori.com](mailto:info@getgori.com) und gib die in der App angezeigte **Konto-ID** an (Einstellungen › Datenschutz), da wir ein anonymes Konto sonst nicht zuordnen können. Wir antworten kostenlos innerhalb von 30 Tagen.
 
 ### EWR, Vereinigtes Königreich und Schweiz (DSGVO / UK GDPR / DSG)
 Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung (Art. 18), Datenübertragbarkeit (Art. 20), **Widerspruch** gegen Verarbeitung auf Grundlage berechtigter Interessen (Art. 21) und Widerruf von Einwilligungen. Du kannst dich bei der Datenschutzaufsichtsbehörde deines Wohn- oder Arbeitsorts oder des Orts des Verstoßes beschweren.

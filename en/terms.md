@@ -4,12 +4,12 @@ lang: en
 doc: terms
 title: Terms of Use
 permalink: /en/terms/
-updated: 2026-11-05
+updated: 2026-11-26
 ---
 
 # Terms of Use
 
-These Terms of Use ("Terms") apply to your use of the Gori iOS app ("Gori", "the app"). Gori is offered by **Ahmet Özgül**, an individual developer established in the Republic of Türkiye ("we", "us"), Hançerli Mahallesi, Atatürk Bulvarı No: 112/9, İlkadım/Samsun, Türkiye. Contact: [ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com).
+These Terms of Use ("Terms") apply to your use of the Gori iOS app ("Gori", "the app"). Gori is offered by **Ahmet Özgül**, an individual developer established in the Republic of Türkiye ("we", "us"), Hançerli Mahallesi, Atatürk Bulvarı No: 112/9, İlkadım/Samsun, Türkiye. Contact: [info@getgori.com](mailto:info@getgori.com).
 
 By using Gori you accept these Terms. If you do not accept them, please do not use the app.
 
@@ -93,7 +93,7 @@ We may update these Terms, for example when features or the law change. The date
 
 These Terms are governed by the laws of the Republic of Türkiye. If you are a consumer living in another country, you also keep the protection of the mandatory consumer law of your country of residence. Consumers in Türkiye can apply to the consumer arbitration committees or consumer courts within the monetary limits set by law. Consumers in the EU can bring proceedings in the courts of their country of residence.
 
-Before taking formal steps, please contact us at [ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com). Most problems can be solved quickly. We are not obliged or willing to take part in dispute resolution proceedings before a consumer arbitration board in the EU.
+Before taking formal steps, please contact us at [info@getgori.com](mailto:info@getgori.com). Most problems can be solved quickly. We are not obliged or willing to take part in dispute resolution proceedings before a consumer arbitration board in the EU.
 
 ## 13. Final provisions
 

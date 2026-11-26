@@ -4,12 +4,12 @@ lang: tr
 doc: terms
 title: Kullanım Koşulları
 permalink: /tr/terms/
-updated: 2026-11-05
+updated: 2026-11-26
 ---
 
 # Kullanım Koşulları
 
-Bu Kullanım Koşulları ("Koşullar"), Gori iOS uygulamasını ("Gori", "uygulama") kullanımınız için geçerlidir. Gori, Türkiye Cumhuriyeti'nde yerleşik bağımsız geliştirici **Ahmet Özgül** ("biz") tarafından sunulur. Adres: Hançerli Mahallesi, Atatürk Bulvarı No: 112/9, İlkadım/Samsun, Türkiye. İletişim: [ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com).
+Bu Kullanım Koşulları ("Koşullar"), Gori iOS uygulamasını ("Gori", "uygulama") kullanımınız için geçerlidir. Gori, Türkiye Cumhuriyeti'nde yerleşik bağımsız geliştirici **Ahmet Özgül** ("biz") tarafından sunulur. Adres: Hançerli Mahallesi, Atatürk Bulvarı No: 112/9, İlkadım/Samsun, Türkiye. İletişim: [info@getgori.com](mailto:info@getgori.com).
 
 Gori'yi kullanarak bu Koşulları kabul etmiş olursunuz. Kabul etmiyorsanız lütfen uygulamayı kullanmayın.
 
@@ -93,7 +93,7 @@ Gori'yi çalışır ve güvenli tutmaya özen gösteririz, ancak her zaman eriş
 
 Bu Koşullara Türkiye Cumhuriyeti hukuku uygulanır. Başka bir ülkede yaşayan bir tüketiciyseniz, ikamet ettiğiniz ülkenin emredici tüketici hukukunun sağladığı koruma da saklıdır. Türkiye'deki tüketiciler, kanunla belirlenen parasal sınırlar dahilinde tüketici hakem heyetlerine veya tüketici mahkemelerine başvurabilir. AB'deki tüketiciler ikamet ettikleri ülkenin mahkemelerinde dava açabilir.
 
-Resmi bir adım atmadan önce lütfen [ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com) adresinden bize ulaşın. Çoğu sorun hızla çözülebilir. AB'deki tüketici uyuşmazlık çözüm kurulları önündeki süreçlere katılma yükümlülüğümüz veya isteğimiz yoktur.
+Resmi bir adım atmadan önce lütfen [info@getgori.com](mailto:info@getgori.com) adresinden bize ulaşın. Çoğu sorun hızla çözülebilir. AB'deki tüketici uyuşmazlık çözüm kurulları önündeki süreçlere katılma yükümlülüğümüz veya isteğimiz yoktur.
 
 ## 13. Son hükümler
 

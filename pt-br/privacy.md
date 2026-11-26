@@ -4,7 +4,7 @@ lang: pt-br
 doc: privacy
 title: Política de Privacidade
 permalink: /pt-br/privacy/
-updated: 2026-11-05
+updated: 2026-11-26
 ---
 
 # Política de Privacidade
@@ -26,7 +26,7 @@ O controlador dos dados descritos aqui é **Ahmet Özgül**, desenvolvedor indep
 
 Endereço: Hançerli Mahallesi, Atatürk Bulvarı No: 112/9, İlkadım/Samsun, Türkiye
 
-Contato para qualquer assunto de privacidade (inclusive como canal do encarregado): **[ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com)**
+Contato para qualquer assunto de privacidade (inclusive como canal do encarregado): **[info@getgori.com](mailto:info@getgori.com)**
 
 ## 2. Como sua conta funciona
 
@@ -133,7 +133,7 @@ As conexões são criptografadas (TLS). O acesso ao banco de dados é restrito p
 
 ## 10. Seus direitos
 
-Você pode ver e editar a maior parte dos seus dados diretamente no app e apagar tudo a qualquer momento em **Perfil › Excluir conta**. Para exercer os direitos abaixo, escreva para [ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com) e inclua o **ID da conta** exibido no app (Ajustes › Privacidade), pois não conseguimos identificar uma conta anônima de outra forma. Respondemos gratuitamente em até 15 dias para usuários no Brasil e em até 30 dias nos demais casos.
+Você pode ver e editar a maior parte dos seus dados diretamente no app e apagar tudo a qualquer momento em **Perfil › Excluir conta**. Para exercer os direitos abaixo, escreva para [info@getgori.com](mailto:info@getgori.com) e inclua o **ID da conta** exibido no app (Ajustes › Privacidade), pois não conseguimos identificar uma conta anônima de outra forma. Respondemos gratuitamente em até 15 dias para usuários no Brasil e em até 30 dias nos demais casos.
 
 ### Brasil (LGPD art. 18)
 Confirmação da existência de tratamento; acesso; correção de dados incompletos, inexatos ou desatualizados; anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade; portabilidade; eliminação dos dados tratados com consentimento; informação sobre com quem compartilhamos; informação sobre a possibilidade de não consentir e suas consequências; revogação do consentimento; e revisão de decisões automatizadas (art. 20). Você também pode peticionar à Autoridade Nacional de Proteção de Dados (ANPD).

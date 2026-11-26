@@ -8,7 +8,7 @@ permalink: /de/support/
 
 # Support
 
-Fragen, Fehler oder Ideen? Schreib an **[ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com)** oder nutze in der App Einstellungen › Feedback senden. Wir antworten meist innerhalb weniger Werktage.
+Fragen, Fehler oder Ideen? Schreib an **[info@getgori.com](mailto:info@getgori.com)** oder nutze in der App Einstellungen › Feedback senden. Wir antworten meist innerhalb weniger Werktage.
 
 ## Häufige Fragen
 

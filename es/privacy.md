@@ -4,7 +4,7 @@ lang: es
 doc: privacy
 title: Política de privacidad
 permalink: /es/privacy/
-updated: 2026-11-05
+updated: 2026-11-26
 ---
 
 # Política de privacidad
@@ -26,7 +26,7 @@ El responsable de los datos descritos aquí es **Ahmet Özgül**, desarrollador 
 
 Dirección: Hançerli Mahallesi, Atatürk Bulvarı No: 112/9, İlkadım/Samsun, Türkiye
 
-Contacto para cualquier asunto de privacidad: **[ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com)**
+Contacto para cualquier asunto de privacidad: **[info@getgori.com](mailto:info@getgori.com)**
 
 ## 2. Cómo funciona tu cuenta
 
@@ -134,7 +134,7 @@ Las conexiones están cifradas (TLS). El acceso a la base de datos está restrin
 
 ## 10. Tus derechos
 
-Puedes ver y editar la mayoría de tus datos directamente en la app y eliminarlo todo en cualquier momento con **Perfil › Eliminar cuenta**. Según dónde vivas, también tienes los derechos siguientes. Para ejercerlos, escribe a [ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com) e incluye el **ID de cuenta** que muestra la app (Ajustes › Privacidad), ya que de otro modo no podemos identificar una cuenta anónima. Respondemos gratis en un plazo de 30 días.
+Puedes ver y editar la mayoría de tus datos directamente en la app y eliminarlo todo en cualquier momento con **Perfil › Eliminar cuenta**. Según dónde vivas, también tienes los derechos siguientes. Para ejercerlos, escribe a [info@getgori.com](mailto:info@getgori.com) e incluye el **ID de cuenta** que muestra la app (Ajustes › Privacidad), ya que de otro modo no podemos identificar una cuenta anónima. Respondemos gratis en un plazo de 30 días.
 
 ### EEE, Reino Unido y Suiza (RGPD / UK GDPR / LPD)
 Acceso (art. 15), rectificación (art. 16), supresión (art. 17), limitación (art. 18), portabilidad (art. 20), **oposición** al tratamiento basado en interés legítimo (art. 21) y retirada del consentimiento. Puedes reclamar ante la autoridad de protección de datos de tu país de residencia o trabajo o del lugar de la infracción (en España, la AEPD).

@@ -8,7 +8,7 @@ permalink: /en/support/
 
 # Support
 
-Questions, bug reports or ideas? E-mail **[ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com)**. You can also use Settings › Send feedback in the app. We usually reply within a few business days.
+Questions, bug reports or ideas? E-mail **[info@getgori.com](mailto:info@getgori.com)**. You can also use Settings › Send feedback in the app. We usually reply within a few business days.
 
 ## Frequently asked questions
 

@@ -4,12 +4,12 @@ lang: pt-br
 doc: terms
 title: Termos de Uso
 permalink: /pt-br/terms/
-updated: 2026-11-05
+updated: 2026-11-26
 ---
 
 # Termos de Uso
 
-Estes Termos de Uso ("Termos") se aplicam ao uso do app de iOS Gori ("Gori", "o app"). O Gori é oferecido por **Ahmet Özgül**, desenvolvedor independente estabelecido na República da Turquia ("nós"), Hançerli Mahallesi, Atatürk Bulvarı No: 112/9, İlkadım/Samsun, Türkiye. Contato: [ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com).
+Estes Termos de Uso ("Termos") se aplicam ao uso do app de iOS Gori ("Gori", "o app"). O Gori é oferecido por **Ahmet Özgül**, desenvolvedor independente estabelecido na República da Turquia ("nós"), Hançerli Mahallesi, Atatürk Bulvarı No: 112/9, İlkadım/Samsun, Türkiye. Contato: [info@getgori.com](mailto:info@getgori.com).
 
 Ao usar o Gori, você aceita estes Termos. Se não aceitar, não use o app.
 
@@ -93,7 +93,7 @@ Podemos atualizar estes Termos, por exemplo quando recursos ou leis mudarem. A d
 
 Estes Termos são regidos pelas leis da República da Turquia. Se você é consumidor e mora em outro país, mantém a proteção das normas imperativas de consumo do seu país de residência. Consumidores no Brasil podem recorrer aos órgãos de defesa do consumidor e ao foro do seu domicílio.
 
-Antes de qualquer medida formal, escreva para [ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com). A maioria dos problemas se resolve rapidamente.
+Antes de qualquer medida formal, escreva para [info@getgori.com](mailto:info@getgori.com). A maioria dos problemas se resolve rapidamente.
 
 ## 13. Disposições finais
 

@@ -4,7 +4,7 @@ lang: en
 doc: privacy
 title: Privacy Policy
 permalink: /en/privacy/
-updated: 2026-11-05
+updated: 2026-11-26
 ---
 
 # Privacy Policy
@@ -26,7 +26,7 @@ This Privacy Policy explains what personal data the Gori iOS app ("Gori", "the a
 
 Address: Hançerli Mahallesi, Atatürk Bulvarı No: 112/9, İlkadım/Samsun, Türkiye
 
-Contact for all privacy matters: **[ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com)**
+Contact for all privacy matters: **[info@getgori.com](mailto:info@getgori.com)**
 
 ## 2. How your account works
 
@@ -133,7 +133,7 @@ Connections are encrypted (TLS). Access to the database is restricted with row-l
 
 ## 10. Your rights
 
-You can view and edit most of your data directly in the app. You can delete everything at any time with **Profile › Delete account**. Depending on where you live, you also have the rights below. To use them, e-mail [ahmetozgultr@gmail.com](mailto:ahmetozgultr@gmail.com). Please include the **account ID** shown in the app (Settings › Privacy), because we cannot identify an anonymous account otherwise. We reply free of charge within 30 days.
+You can view and edit most of your data directly in the app. You can delete everything at any time with **Profile › Delete account**. Depending on where you live, you also have the rights below. To use them, e-mail [info@getgori.com](mailto:info@getgori.com). Please include the **account ID** shown in the app (Settings › Privacy), because we cannot identify an anonymous account otherwise. We reply free of charge within 30 days.
 
 ### Everyone
 Access, correction, deletion, and withdrawal of consent at any time.
